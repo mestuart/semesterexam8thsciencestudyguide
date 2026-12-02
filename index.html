@@ -1,0 +1,1232 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>8th Grade Science Semester Final Study Guide</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Source+Sans+3:wght@400;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>
+/* Same shell as the Unit 3 and Unit 4 study guides: orange spirit band with paw logo, gray-and-white study panels, tabs. */
+:root{--bg:#f3f4f5;--surface:#fff;--ink:#22262a;--muted:#59626b;--line:#d5d9dd;--force:#d8560c;--react:#59626b;--good:#1b7a4b;--bad:#b3342d;--obj:#e4e7ea;--grid:#e9ecef;--accent:#c24e0a;--on-accent:#fff;--good-bg:#e2f3ea;--bad-bg:#fbe8e6;--orange:#f26b1d;--orange-soft:#fdeadd;--band-ink:#1f2328;--gray-dark:#3a4046;
+--display:"Barlow Condensed","Arial Narrow",sans-serif;--body:"Source Sans 3","Segoe UI",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,Menlo,monospace;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#181b1e;--surface:#23272b;--ink:#eceef0;--muted:#a3acb5;--line:#384047;--force:#ff9a55;--react:#b4bcc5;--good:#53c88f;--bad:#ff8f86;--obj:#343b42;--grid:#2b3238;--accent:#ff9a55;--on-accent:#1a1d20;--good-bg:#17342a;--bad-bg:#3b1f1f;--orange-soft:#3a2a1f;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#181b1e;--surface:#23272b;--ink:#eceef0;--muted:#a3acb5;--line:#384047;--force:#ff9a55;--react:#b4bcc5;--good:#53c88f;--bad:#ff8f86;--obj:#343b42;--grid:#2b3238;--accent:#ff9a55;--on-accent:#1a1d20;--good-bg:#17342a;--bad-bg:#3b1f1f;--orange-soft:#3a2a1f;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;padding:0 0 48px;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.5;overflow-x:clip}
+.in{max-width:780px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.band{background:var(--orange);color:var(--band-ink);border-bottom:6px solid var(--gray-dark);padding:calc(18px + env(safe-area-inset-top,0px)) 0 16px}
+.band .in{display:flex;gap:16px;align-items:center}
+.logo{flex:none;width:76px;height:76px;border-radius:50%;background:#fff;border:3px solid var(--gray-dark);display:grid;place-items:center;overflow:hidden}
+.logo svg{width:46px;height:46px}
+.titles{flex:1 1 0;display:flex;flex-direction:column;gap:2px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0}
+.band .eyebrow{color:var(--band-ink);font-weight:700}
+.band h1{font-family:var(--display);font-weight:800;font-size:clamp(28px,7vw,52px);line-height:.95;letter-spacing:.01em;text-transform:uppercase;margin:0;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.4);text-wrap:balance}
+.band .sub{margin:4px 0 0;font-weight:600;font-size:15px}
+.nw{white-space:nowrap}
+.cradle{flex:none;width:130px;height:auto}
+@media (prefers-reduced-motion:no-preference){.cradle .spin{animation:spin 6s linear infinite;transform-origin:65px 60px}.cradle .spin2{animation:spin 9s linear infinite reverse;transform-origin:65px 60px}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (max-width:640px){.band .in{flex-wrap:wrap}.titles{flex:1 1 200px}.cradle{display:none}}
+main.in{display:flex;flex-direction:column;gap:16px;padding-top:16px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,select:focus-visible,a:focus-visible,.card:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.tab{border:2px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 14px;font-weight:700;font-size:15px;min-height:44px}
+.tab[aria-current="page"]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.panel{display:flex;flex-direction:column;gap:14px}.panel[hidden]{display:none}
+.h2{font-family:var(--display);font-weight:700;font-size:clamp(26px,6vw,34px);line-height:1.05;margin:0;text-transform:uppercase;letter-spacing:.01em}
+.h3{font-family:var(--display);font-weight:700;font-size:22px;line-height:1.1;margin:0}
+.unit-h{display:flex;align-items:center;gap:10px;margin-top:14px;padding-top:14px;border-top:3px solid var(--gray-dark)}
+.unit-h .n{font:700 13px var(--mono);background:var(--gray-dark);color:#fff;border-radius:6px;padding:3px 8px}
+.box{background:var(--surface);border:2px solid var(--line);border-radius:16px;padding:16px 18px;display:flex;flex-direction:column;gap:10px}
+.box.hot{border-color:var(--orange);background:var(--orange-soft)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.box p,.box ul,.box ol{margin:0}
+.box ul,.box ol{padding-left:22px;display:flex;flex-direction:column;gap:4px}
+.chip{align-self:flex-start;font-family:var(--mono);font-size:12px;font-weight:700;border:1.5px solid var(--line);border-radius:6px;padding:2px 8px;color:var(--muted);background:var(--surface)}
+.formula{white-space:pre;font-family:var(--mono);font-weight:700;font-size:clamp(17px,4.4vw,24px);background:var(--gray-dark);color:#fff;border-radius:12px;padding:12px 16px;overflow-x:auto}
+.tbl{overflow-x:auto}
+.tbl table{border-collapse:collapse;width:100%;font-size:15px}
+.tbl th,.tbl td{border:1.5px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+.tbl th{background:var(--obj)}
+details.acc{border:2px solid var(--line);border-radius:12px;background:var(--surface)}
+details.acc summary{cursor:pointer;padding:11px 14px;font-weight:700}
+details.acc .in2{padding:0 14px 14px;display:flex;flex-direction:column;gap:6px}
+.vocab{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:8px;margin:0}
+.vocab div{border:1.5px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--surface)}
+.vocab dt{font-weight:700}.vocab dd{margin:2px 0 0;font-size:15px;color:var(--muted)}
+.avoid{border-left:5px solid var(--bad);background:var(--bad-bg);border-radius:0 10px 10px 0;padding:8px 12px;font-size:16px}
+.fig{background-color:var(--surface);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:14px 14px;border:1.5px solid var(--line);border-radius:12px;padding:6px;display:flex;justify-content:center}
+.fig svg{width:100%;max-width:460px;height:auto;display:block}
+svg .lbl{fill:var(--ink);font:700 11px var(--mono)}
+svg .cap{fill:var(--muted);font:600 11.5px var(--body)}
+svg .wv{fill:none;stroke:var(--accent);stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+svg .rest{stroke:var(--muted);stroke-width:1.5;stroke-dasharray:4 4}
+svg .hl{fill:var(--force);stroke:var(--ink);stroke-width:1.5}
+svg .obj{fill:var(--obj);stroke:var(--ink);stroke-width:2}
+svg .arr line{stroke:currentColor}svg .arr polygon{fill:currentColor}
+svg .arr.f{color:var(--force)}svg .arr.n{color:var(--ink)}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.btn{border:2px solid var(--line);background:var(--surface);border-radius:10px;padding:9px 16px;font-weight:700;min-height:44px;text-decoration:none;display:inline-block;color:var(--ink)}
+.btn:hover:not(:disabled){border-color:var(--accent)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.btn.good{background:var(--good);border-color:var(--good);color:#fff}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.bar{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;justify-content:space-between}
+.seg{display:inline-flex;border:2px solid var(--line);border-radius:10px;overflow:hidden;background:var(--surface)}
+.seg button{border:0;background:transparent;padding:7px 14px;font-weight:600;font-size:15px;min-height:40px}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--on-accent)}
+select.pick{font:inherit;font-size:16px;color:var(--ink);background:var(--surface);border:2px solid var(--line);border-radius:10px;padding:8px 10px;min-height:44px;max-width:100%}
+.meter{display:flex;flex-direction:column;gap:6px}
+.meter-top{display:flex;justify-content:space-between;gap:12px;font-size:15px;color:var(--muted);font-variant-numeric:tabular-nums}
+.track{height:8px;border-radius:8px;background:var(--line);overflow:hidden;display:flex}
+.track i{display:block;height:100%}.track .got{background:var(--good)}.track .miss{background:var(--react)}
+.stage{perspective:1200px}
+.card{display:grid;width:100%;text-align:left;border:0;padding:0;background:none;border-radius:18px;transform-style:preserve-3d;transition:transform .55s cubic-bezier(.3,.7,.2,1)}
+.card.flipped{transform:rotateY(180deg)}
+.face{grid-area:1/1;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:var(--surface);border:2px solid var(--line);border-radius:18px;padding:20px;min-height:320px;display:flex;flex-direction:column;gap:14px}
+.face.back{transform:rotateY(180deg)}
+.term{font-family:var(--display);font-weight:700;font-size:clamp(32px,8vw,52px);line-height:1.05;margin:0;text-wrap:balance}
+.front-center{flex:1;display:flex;flex-direction:column;justify-content:center;gap:12px}
+.flip-hint{font-size:14px;color:var(--muted);margin:0}
+.def{margin:0;font-size:19px}
+.state-pill{align-self:flex-start;font-size:13px;font-weight:700;border-radius:999px;padding:2px 10px}
+.state-pill.got{background:var(--good-bg);color:var(--good)}.state-pill.miss{background:var(--bad-bg);color:var(--bad)}
+.actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center}
+.actions .grp{display:flex;gap:10px;flex-wrap:wrap}
+.note{color:var(--muted);font-size:14px;margin:0}
+.qcard{background:var(--surface);border:2px solid var(--line);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:14px}
+.qtext{font-family:var(--display);font-weight:600;font-size:clamp(20px,4.5vw,24px);line-height:1.25;margin:0;text-wrap:balance}
+.opts{display:flex;flex-direction:column;gap:10px}
+.opt{text-align:left;border:2px solid var(--line);background:var(--surface);border-radius:12px;padding:12px 14px;display:flex;gap:12px;align-items:flex-start}
+.opt .k{font-family:var(--mono);font-weight:700;font-size:13px;border:1.5px solid var(--line);border-radius:6px;min-width:26px;height:26px;display:inline-flex;align-items:center;justify-content:center;flex:none}
+.opt:hover:not(:disabled){border-color:var(--accent)}.opt:disabled{cursor:default}
+.opt.right{border-color:var(--good);background:var(--good-bg)}.opt.wrong{border-color:var(--bad);background:var(--bad-bg)}
+.fb{border-radius:12px;padding:12px 14px;border:2px solid var(--line)}
+.fb.right{border-color:var(--good);background:var(--good-bg)}.fb.wrong{border-color:var(--bad);background:var(--bad-bg)}
+.fb strong{display:block}
+.dataset{background:var(--obj);border-radius:10px;padding:10px 12px}
+.score{font-family:var(--display);font-weight:700;font-size:clamp(40px,10vw,64px);line-height:1;margin:0;font-variant-numeric:tabular-nums}
+.review{display:flex;flex-direction:column;gap:10px;margin:0;padding:0;list-style:none}
+.review li{border:2px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--surface)}
+.review .q{font-weight:700;margin:0 0 4px}.review .a{margin:0;color:var(--good);font-weight:600}.review .w{margin:4px 0 0;color:var(--muted);font-size:15px}
+.unitscore{display:grid;gap:6px}
+.unitscore div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;font-size:15px}
+.unitscore .track{grid-column:1/-1}
+.hideans .ans{color:transparent;background:var(--line);border-radius:6px;cursor:pointer;user-select:none;display:inline-block;min-width:3em}
+.hideans .ans.rev{color:inherit;background:none;cursor:default;user-select:auto}
+.check{display:grid;gap:6px}
+.check label{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;border:1.5px solid var(--line);border-radius:10px;background:var(--surface);cursor:pointer}
+.check input{width:20px;height:20px;margin-top:2px;accent-color:var(--good);flex:none}
+.check b{font-family:var(--mono);font-size:13px}
+.opt.sel{border-color:var(--accent);box-shadow:inset 0 0 0 2px var(--accent)}
+.ddrow{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
+.ddrow label{font-weight:600;flex:1 1 220px}
+.ddrow select,.numin{font:inherit;font-size:16px;color:var(--ink);background:var(--surface);border:2px solid var(--line);border-radius:10px;padding:8px 10px;min-height:44px;min-width:170px}
+.numin{min-width:0;width:140px}
+.ddrow select.ok{border-color:var(--good);background:var(--good-bg)}.ddrow select.bad{border-color:var(--bad);background:var(--bad-bg)}
+textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--surface);border:2px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;resize:vertical}
+.mx{width:100%;border-collapse:collapse;font-size:15px}
+.mx th,.mx td{border:1.5px solid var(--line);padding:8px 10px;text-align:center;vertical-align:middle}
+.mx thead th{background:var(--obj);font-size:14px}.mx tbody th{text-align:left;font-weight:600;min-width:150px}
+.mx input{width:22px;height:22px;accent-color:var(--accent)}
+.mx .cellok{background:var(--good-bg)}.mx .cellbad{background:var(--bad-bg)}
+.pgrow{border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--surface);display:flex;flex-direction:column;gap:6px}
+.pglist,.box .pgrow+.pgrow{margin-top:8px}.pglist{display:flex;flex-direction:column;gap:8px}
+.pgtop,.pgbot{display:flex;flex-wrap:wrap;gap:6px 10px;justify-content:space-between;align-items:center}
+.pgtop b{font-family:var(--mono);font-size:13px;margin-right:4px}
+.lv{font-size:13px;font-weight:700;border-radius:999px;padding:2px 10px;white-space:nowrap}
+.lv.bad{background:var(--bad-bg);color:var(--bad)}.lv.mid{background:var(--orange-soft);color:var(--accent)}.lv.good{background:var(--good-bg);color:var(--good)}.lv.none{background:var(--obj);color:var(--muted)}
+.track .bad{background:var(--bad)}
+.btn.sm{min-height:38px;padding:6px 12px;font-size:14px}
+.grp{display:flex;gap:8px;flex-wrap:wrap}
+.vh{position:absolute;left:-9999px}
+.gxt td,.gxt th{width:25%}
+.qtabs .btn{display:inline-flex;gap:8px;align-items:center}.qn{font:700 12px var(--mono);background:var(--obj);color:var(--ink);border-radius:999px;padding:1px 8px}.qtabs .btn[aria-pressed="true"] .qn{background:var(--orange);color:#fff}.gxt svg{margin:0 auto}
+@media (max-width:480px){body{font-size:16px}.face{padding:16px}.def{font-size:17px}}
+@media (prefers-reduced-motion:reduce){.card{transition:none}}
+</style></head><body>
+
+<header class="band"><div class="in">
+  <div class="logo"><svg viewBox="0 0 64 64" role="img" aria-label="Paw print"><ellipse cx="32" cy="44" rx="15" ry="11" fill="#f26b1d"/><ellipse cx="13" cy="30" rx="6" ry="8.5" fill="#f26b1d" transform="rotate(-18 13 30)"/><ellipse cx="25" cy="17" rx="6" ry="9" fill="#f26b1d" transform="rotate(-6 25 17)"/><ellipse cx="39" cy="17" rx="6" ry="9" fill="#f26b1d" transform="rotate(6 39 17)"/><ellipse cx="51" cy="30" rx="6" ry="8.5" fill="#f26b1d" transform="rotate(18 51 30)"/></svg></div>
+  <div class="titles">
+    <p class="eyebrow">Moore Middle School · Celina ISD · Grade 8 Science</p>
+    <h1><span class="nw">8th Grade</span> <span class="nw">Science</span> <span class="nw">Semester Final</span> <span class="nw">Study Guide</span></h1>
+    <p class="sub">Fall semester · TEKS 8.6A–E, 8.7A–B, 8.8A–B, 8.9A–C</p>
+  </div>
+  <svg class="cradle" viewBox="0 0 130 120" role="img" aria-label="An atom with orbiting electrons">
+    <g class="spin"><ellipse cx="65" cy="60" rx="56" ry="20" fill="none" stroke="#3a4046" stroke-width="5"/><circle cx="121" cy="60" r="7" fill="#fff" stroke="#3a4046" stroke-width="3"/></g>
+    <g class="spin2"><ellipse cx="65" cy="60" rx="56" ry="20" fill="none" stroke="#3a4046" stroke-width="5" transform="rotate(60 65 60)"/><ellipse cx="65" cy="60" rx="56" ry="20" fill="none" stroke="#3a4046" stroke-width="5" transform="rotate(-60 65 60)"/></g>
+    <circle cx="65" cy="60" r="12" fill="#3a4046"/>
+  </svg>
+</div></header>
+
+<main class="in">
+  <nav class="tabs" aria-label="Study sections">
+    <button class="tab" id="tab-guide" type="button">Study guide</button>
+    <button class="tab" id="tab-cards" type="button">Flash cards</button>
+    <button class="tab" id="tab-quiz" type="button">Practice quiz</button>
+    <button class="tab" id="tab-charts" type="button">Charts</button>
+    <button class="tab" id="tab-check" type="button">My progress</button>
+  </nav>
+
+  <section class="panel" id="view-guide" aria-label="Study guide">
+    <h2 class="h2">Study Guide</h2>
+    <p>Everything on the fall semester final, one topic at a time. Each TEKS has the key ideas, the words to know and the mistakes students make most. Jump to a topic:</p>
+    <div class="cta" id="unit-links"></div>
+    <div id="guide-body" class="panel"></div>
+    <details class="acc"><summary>Full vocabulary list (all units)</summary><div class="in2"><dl class="vocab" id="vocab-list"></dl></div></details>
+    <div class="cta">
+      <a class="btn primary" href="#cards">Practice with flash cards</a>
+      <a class="btn" href="#quiz">Take the practice quiz</a>
+      <a class="btn" href="#charts">Study the charts</a>
+    </div>
+  </section>
+
+  <section class="panel" id="view-cards" aria-label="Flash cards" hidden></section>
+  <section class="panel" id="view-quiz" aria-label="Practice quiz" hidden></section>
+
+  <section class="panel" id="view-charts" aria-label="Charts" hidden>
+    <h2 class="h2">Charts</h2>
+    <div class="box" id="chart-box">
+      <p>Use these charts to study. Press <strong>Practice mode</strong> to hide the answers, then fill in each blank in your head and tap a gray box to check it.</p>
+      <p><button type="button" class="btn" data-hideans="chart-box" aria-pressed="false">Practice mode: hide answers</button></p>
+      <div id="charts-body" class="panel"></div>
+    </div>
+  </section>
+
+  <section class="panel" id="view-check" aria-label="My progress" hidden>
+    <h2 class="h2">My Progress</h2>
+    <p>This page tracks your practice quiz answers for each TEKS and tells you what to study next. It uses your last 10 answers for each TEKS, so your score goes up as you improve. Your progress is saved on this device.</p>
+    <div id="pg-body" class="panel"></div>
+    <h3 class="h3" style="margin-top:10px">TEKS checklist</h3>
+    <p>Check off each standard when you can explain it without looking. Your checks are saved on this device.</p>
+    <div class="meter"><div class="meter-top"><span id="ck-count"></span></div><div class="track"><i class="got" id="ck-bar"></i></div></div>
+    <div class="check" id="ck-list"></div>
+  </section>
+</main>
+
+<script>
+(function () {
+  function $(id) { return document.getElementById(id); }
+  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
+  function shuffle(a) { var b = a.slice(); for (var i = b.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var x = b[i]; b[i] = b[j]; b[j] = x; } return b; }
+
+  /* ---------- drawing helpers (same style as earlier guides) ---------- */
+  function arrow(x1, y1, x2, y2, cls, w) {
+    w = w || 3; var dx = x2 - x1, dy = y2 - y1, len = Math.hypot(dx, dy), ux = dx / len, uy = dy / len, hs = 10;
+    var bx = x2 - ux * hs, by = y2 - uy * hs, px = -uy * 5.5, py = ux * 5.5;
+    return '<g class="arr ' + cls + '"><line x1="' + x1 + '" y1="' + y1 + '" x2="' + bx + '" y2="' + by + '" stroke-width="' + w + '"/><polygon points="' + x2 + ',' + y2 + ' ' + (bx + px) + ',' + (by + py) + ' ' + (bx - px) + ',' + (by - py) + '"/></g>';
+  }
+  function t(x, y, s, a, c) { return '<text class="' + (c || 'lbl') + '" x="' + x + '" y="' + y + '" text-anchor="' + (a || 'middle') + '">' + s + '</text>'; }
+  function wave(x0, y0, A, L, n) { var p = []; for (var i = 0; i <= n * 24; i++) p.push((x0 + L * i / 24).toFixed(1) + ',' + (y0 - A * Math.sin(2 * Math.PI * i / 24)).toFixed(1)); return '<polyline class="wv" points="' + p.join(' ') + '"/>'; }
+  function dot(x, y) { return '<circle class="hl" cx="' + x + '" cy="' + y + '" r="5"/>'; }
+
+  var FIG = {
+    matter: function () {
+      var o = '<svg viewBox="0 0 440 150" role="img" aria-label="Particle models. Element: one kind of atom. Compound: two kinds of atoms bonded the same way. Homogeneous mixture: particles evenly spread. Heterogeneous mixture: particles in separate clumps.">';
+      ['Element', 'Compound', 'Homogeneous', 'Heterogeneous'].forEach(function (n, i) { o += '<rect class="obj" x="' + (i * 110 + 4) + '" y="4" width="102" height="104" rx="8" style="fill:var(--surface)"/>' + t(i * 110 + 55, 128, n, 'middle', 'lbl') + t(i * 110 + 55, 143, ['one kind of atom', 'bonded, fixed ratio', 'evenly mixed', 'can see the parts'][i], 'middle', 'cap'); });
+      [[25, 28], [55, 35], [85, 28], [30, 78], [60, 82], [88, 70]].forEach(function (p) { o += '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="10" fill="#f26b1d" stroke="var(--ink)" stroke-width="1.5"/>'; });
+      [[128, 30], [170, 40], [130, 78], [175, 85]].forEach(function (p) { o += '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="10" fill="#f26b1d" stroke="var(--ink)" stroke-width="1.5"/><circle cx="' + (p[0] + 16) + '" cy="' + p[1] + '" r="7" fill="var(--gray-dark)" stroke="var(--ink)" stroke-width="1.5"/>'; });
+      [[240, 25], [270, 50], [300, 25], [245, 80], [285, 88], [315, 65], [258, 55]].forEach(function (p, i) { o += '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="' + (i % 2 ? 6 : 9) + '" fill="' + (i % 2 ? 'var(--gray-dark)' : '#f26b1d') + '" stroke="var(--ink)" stroke-width="1.5"/>'; });
+      [[345, 25], [365, 33], [350, 48], [368, 55]].forEach(function (p) { o += '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="9" fill="#f26b1d" stroke="var(--ink)" stroke-width="1.5"/>'; });
+      [[395, 70], [412, 80], [398, 92], [418, 62]].forEach(function (p) { o += '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="6" fill="var(--gray-dark)" stroke="var(--ink)" stroke-width="1.5"/>'; });
+      return o + '</svg>';
+    },
+    photo: function () {
+      return '<svg viewBox="0 0 440 120" role="img" aria-label="Photosynthesis equation with atom counts: 6 carbon, 12 hydrogen, 18 oxygen on each side.">' +
+        t(220, 26, '6CO₂  +  6H₂O   →   C₆H₁₂O₆  +  6O₂', 'middle', 'lbl').replace('class="lbl"', 'class="lbl" style="font-size:17px"') +
+        t(110, 50, 'reactants', 'middle', 'cap') + t(330, 50, 'products', 'middle', 'cap') +
+        '<rect x="40" y="62" width="140" height="50" rx="8" class="obj"/><rect x="260" y="62" width="140" height="50" rx="8" class="obj"/>' +
+        t(110, 82, 'C 6 · H 12 · O 18') + t(330, 82, 'C 6 · H 12 · O 18') + t(110, 102, '36 atoms', 'middle', 'cap') + t(330, 102, '36 atoms', 'middle', 'cap') +
+        arrow(188, 87, 252, 87, 'f') + t(220, 115, 'same atoms, rearranged', 'middle', 'cap') + '</svg>';
+    },
+    ph: function () {
+      var cols = ['#c0392b', '#d9481f', '#e8641c', '#f08a24', '#f4ac2c', '#e8c547', '#b9cf4a', '#6fbf5a', '#3fae8a', '#2c9bb0', '#2e7fc4', '#3866c9', '#4a4fc2', '#5a3db6', '#5b2a9e'];
+      var o = '<svg viewBox="0 0 440 130" role="img" aria-label="pH scale from 0 to 14. Below 7 is acid, 7 is neutral water, above 7 is base. Examples: lemon juice 2, vinegar 3, milk 6, water 7, baking soda 9, ammonia 11, bleach 13.">';
+      cols.forEach(function (c, i) { o += '<rect x="' + (10 + i * 28) + '" y="40" width="28" height="30" fill="' + c + '" stroke="var(--ink)" stroke-width="1"/>' + t(24 + i * 28, 60, i, 'middle', 'lbl').replace('class="lbl"', 'class="lbl" style="fill:#fff"'); });
+      o += t(108, 30, '← ACID (stronger toward 0)', 'middle', 'lbl') + t(206, 30, 'neutral', 'middle', 'lbl') + t(340, 30, 'BASE (stronger toward 14) →', 'middle', 'lbl');
+      [[2, 'lemon'], [3, 'vinegar'], [6, 'milk'], [7, 'water'], [9, 'baking soda'], [11, 'ammonia'], [13, 'bleach']].forEach(function (e, k) { o += '<line x1="' + (24 + e[0] * 28) + '" y1="72" x2="' + (24 + e[0] * 28) + '" y2="' + (84 + (k % 2) * 16) + '" stroke="var(--muted)"/>' + t(24 + e[0] * 28, 96 + (k % 2) * 16, e[1], 'middle', 'cap'); });
+      return o + '</svg>';
+    },
+    fma: function () {
+      return '<svg viewBox="0 0 440 130" role="img" aria-label="Two carts pushed with the same 20 newton force. The 2 kilogram cart accelerates at 10 meters per second squared. The 4 kilogram cart accelerates at 5 meters per second squared.">' +
+        arrow(20, 40, 90, 40, 'f', 4) + t(55, 30, '20 N') + '<rect class="obj" x="96" y="20" width="60" height="40" rx="5"/>' + t(126, 45, '2 kg') + t(300, 45, 'a = 20 ÷ 2 = 10 m/s²', 'middle', 'lbl') +
+        arrow(20, 100, 90, 100, 'f', 4) + t(55, 90, '20 N') + '<rect class="obj" x="96" y="76" width="96" height="48" rx="5"/>' + t(144, 105, '4 kg') + t(316, 105, 'a = 20 ÷ 4 = 5 m/s²', 'middle', 'lbl') + '</svg>';
+    },
+    net: function () {
+      return '<svg viewBox="0 0 440 110" role="img" aria-label="A box with 30 newtons pushing right and 10 newtons pushing left. Net force is 20 newtons to the right.">' +
+        arrow(20, 50, 150, 50, 'f', 4) + t(85, 40, '30 N') + '<rect class="obj" x="155" y="25" width="70" height="50" rx="5"/>' + arrow(300, 50, 230, 50, 'n', 4) + t(265, 40, '10 N') +
+        t(370, 45, 'net force', 'middle', 'cap') + t(370, 62, '20 N right') + t(220, 100, '30 − 10 = 20 N (opposite directions subtract)', 'middle', 'cap') + '</svg>';
+    },
+    rocket: function () {
+      return '<svg viewBox="0 0 440 170" role="img" aria-label="A rocket. Exhaust gas is pushed down and the gas pushes the rocket up: Newton\'s third law. Thrust greater than weight gives upward acceleration: second law. The rocket sat still until an unbalanced force acted: first law.">' +
+        '<path class="obj" d="M200 20 Q215 30 215 60 L215 115 L185 115 L185 60 Q185 30 200 20Z"/><path class="obj" d="M185 95 L170 120 L185 115Z M215 95 L230 120 L215 115Z"/>' +
+        '<path d="M190 118 L200 160 L210 118Z" fill="#f26b1d"/>' + arrow(240, 80, 240, 22, 'f', 4) + t(250, 50, 'gas pushes rocket up', 'start', 'cap') + arrow(160, 120, 160, 165, 'n', 4) + t(150, 150, 'rocket pushes gas down', 'end', 'cap') +
+        t(330, 100, '3rd law: action–reaction', 'start', 'lbl').replace('x="330"', 'x="252"').replace('y="100"', 'y="86"') + '</svg>';
+    },
+    wave: function () {
+      var tick = function (x) { return '<line x1="' + x + '" y1="14" x2="' + x + '" y2="30" stroke="var(--ink)" stroke-width="2"/>'; };
+      return '<svg viewBox="0 0 400 176" role="img" aria-label="A transverse wave with the wavelength marked crest to crest, the amplitude marked from the resting point to a crest and to a trough, and frequency labeled along the bottom.">' +
+        '<line class="rest" x1="6" y1="80" x2="394" y2="80"/>' + wave(70, 80, 34, 100, 3) + dot(95, 46) + dot(195, 46) + dot(295, 46) + dot(145, 114) + dot(245, 114) +
+        tick(195) + tick(295) + arrow(245, 22, 198, 22, 'n') + arrow(245, 22, 292, 22, 'n') + t(245, 11, 'wavelength') + t(195, 40, 'crest') +
+        arrow(95, 80, 95, 51, 'f') + t(86, 34, 'amplitude', 'end') + arrow(145, 80, 145, 109, 'f') + t(145, 136, 'amplitude') + t(245, 136, 'trough') +
+        '<text class="cap" x="8" y="96" text-anchor="start">resting point</text>' + arrow(20, 152, 380, 152, 'n') + t(200, 170, 'frequency: waves that pass a point each second (Hz)') + '</svg>';
+    },
+    spec: function () {
+      var names = [['Radio', ''], ['Micro', 'wave'], ['Infra', 'red'], ['Visible', 'light'], ['Ultra', 'violet'], ['X-ray', ''], ['Gamma', 'ray']];
+      var o = '<svg viewBox="0 0 420 150" role="img" aria-label="The electromagnetic spectrum in order: radio, microwave, infrared, visible light, ultraviolet, X-ray, gamma ray. Toward gamma rays, wavelength gets shorter, frequency higher and energy greater."><defs><linearGradient id="vis" x1="0" x2="1"><stop offset="0" stop-color="#d93025"/><stop offset=".25" stop-color="#f4b400"/><stop offset=".5" stop-color="#34a853"/><stop offset=".75" stop-color="#1a73e8"/><stop offset="1" stop-color="#7b3fc4"/></linearGradient></defs>';
+      names.forEach(function (n, i) {
+        var x = 6 + i * 58;
+        o += i === 3 ? '<rect x="' + x + '" y="20" width="54" height="52" rx="6" fill="url(#vis)" stroke="var(--ink)" stroke-width="1.5"/>' : '<rect x="' + x + '" y="20" width="54" height="52" rx="6" fill="var(--orange)" fill-opacity="' + (0.18 + i * 0.12).toFixed(2) + '" stroke="var(--ink)" stroke-width="1.5"/>';
+        o += '<text class="cap" x="' + (x + 27) + '" y="' + (n[1] ? 43 : 50) + '" text-anchor="middle" style="fill:' + (i === 3 ? '#fff' : 'var(--ink)') + ';font-weight:700">' + n[0] + '</text>';
+        if (n[1]) o += '<text class="cap" x="' + (x + 27) + '" y="57" text-anchor="middle" style="fill:' + (i === 3 ? '#fff' : 'var(--ink)') + ';font-weight:700">' + n[1] + '</text>';
+      });
+      return o + arrow(210, 92, 16, 92, 'n') + arrow(210, 92, 404, 92, 'f') +
+        '<text class="cap" x="8" y="114">longer wavelength</text><text class="cap" x="8" y="128">lower frequency</text><text class="cap" x="8" y="142">less energy</text>' +
+        '<text class="cap" x="412" y="114" text-anchor="end">shorter wavelength</text><text class="cap" x="412" y="128" text-anchor="end">higher frequency</text><text class="cap" x="412" y="142" text-anchor="end">more energy</text></svg>';
+    },
+    hr: function () {
+      var o = '<svg viewBox="0 0 440 300" role="img" aria-label="Hertzsprung-Russell diagram. Temperature on the x-axis, hottest on the left. Luminosity on the y-axis. Main sequence runs from top left to bottom right. Giants and supergiants are top right. White dwarfs are bottom left. The Sun is in the middle of the main sequence.">' +
+        '<rect x="50" y="10" width="380" height="240" fill="var(--obj)" opacity=".5"/>' +
+        '<path d="M70 35 Q240 130 410 230" stroke="var(--orange)" stroke-width="30" stroke-opacity=".3" fill="none" stroke-linecap="round"/>';
+      [[78, 38, '#5b8cff', 10], [125, 70, '#8fb0ff', 8], [180, 105, '#dfe8ff', 7], [290, 165, '#ffc66b', 6], [350, 198, '#ff8b4a', 5], [405, 228, '#ff5a3c', 4], [330, 60, '#ff7a3c', 13], [380, 36, '#ff4a2c', 18], [100, 210, '#e8eeff', 5], [125, 226, '#e8eeff', 4]].forEach(function (s) { o += '<circle cx="' + s[0] + '" cy="' + s[1] + '" r="' + s[3] + '" fill="' + s[2] + '" stroke="var(--ink)" stroke-width="1"/>'; });
+      return o + '<circle cx="238" cy="137" r="8" fill="#ffd84a" stroke="var(--ink)" stroke-width="1.5"/>' + t(252, 156, 'Sun', 'start') +
+        t(170, 82, 'main sequence', 'middle', 'lbl').replace('<text', '<text transform="rotate(30 170 82)"') + t(350, 90, 'giants & supergiants') + t(112, 245, 'white dwarfs') +
+        t(240, 272, 'Temperature  (hot ←  → cool)') + t(60, 288, 'blue', 'start', 'cap') + t(430, 288, 'red', 'end', 'cap') +
+        '<text class="lbl" x="22" y="130" text-anchor="middle" transform="rotate(-90 22 130)">Luminosity (brightness) →</text></svg>';
+    },
+    life: function () {
+      var box = function (x, y, w, s, hot) { return '<rect class="obj" x="' + x + '" y="' + y + '" width="' + w + '" height="30" rx="6"' + (hot ? ' style="fill:var(--orange-soft)"' : '') + '/>' + t(x + w / 2, y + 19, s); };
+      return '<svg viewBox="0 0 460 200" role="img" aria-label="Star life cycle. Nebula to protostar to main sequence. Average star: red giant, planetary nebula, white dwarf. Massive star: red supergiant, supernova, neutron star or black hole.">' +
+        box(6, 85, 64, 'nebula') + arrow(72, 100, 86, 100, 'n') + box(88, 85, 78, 'protostar') + arrow(168, 100, 182, 100, 'n') + box(184, 85, 100, 'main sequence') +
+        arrow(214, 83, 60, 52, 'n') + arrow(214, 117, 60, 148, 'n') +
+        t(10, 14, 'AVERAGE STAR (like the Sun)', 'start', 'cap') + box(6, 20, 90, 'red giant') + arrow(98, 35, 114, 35, 'n') + box(116, 20, 130, 'planetary nebula') + arrow(248, 35, 262, 35, 'n') + box(264, 20, 100, 'white dwarf', 1) +
+        t(10, 196, 'MASSIVE STAR', 'start', 'cap') + box(6, 150, 110, 'red supergiant') + arrow(118, 165, 132, 165, 'n') + box(134, 150, 88, 'supernova') + arrow(224, 165, 238, 165, 'n') + box(240, 150, 214, 'neutron star or black hole', 1) +
+        '</svg>';
+    },
+    galaxy: function () {
+      var o = '<svg viewBox="0 0 440 160" role="img" aria-label="Three galaxy types. Spiral: disk with arms and central bulge; the Milky Way is a spiral and our solar system is in one of its arms. Elliptical: smooth oval of old stars. Irregular: no clear shape.">';
+      o += '<g transform="translate(75 70)"><ellipse rx="10" ry="8" fill="#f4b400"/>';
+      for (var k = 0; k < 2; k++) { o += '<path d="M0 0 ' + [1, 2, 3, 4, 5, 6, 7, 8].map(function (i) { var a = i * 0.55 + k * Math.PI, r = i * 6.5; return 'L' + (r * Math.cos(a)).toFixed(1) + ' ' + (r * Math.sin(a) * 0.8).toFixed(1); }).join(' ') + '" fill="none" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"/>'; }
+      o += '<circle cx="30" cy="-14" r="4" class="hl"/></g>' + t(75, 135, 'Spiral') + t(75, 150, 'red dot = our Sun', 'middle', 'cap');
+      o += '<ellipse cx="220" cy="70" rx="55" ry="34" fill="#f4b400" fill-opacity=".35" stroke="var(--ink)" stroke-width="2"/><ellipse cx="220" cy="70" rx="25" ry="15" fill="#f4b400" fill-opacity=".6"/>' + t(220, 135, 'Elliptical') + t(220, 150, 'oval, old stars, little gas', 'middle', 'cap');
+      [[340, 50], [355, 72], [372, 58], [362, 92], [388, 80], [348, 98], [395, 54], [380, 104]].forEach(function (p, i) { o += '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="' + (4 + i % 3 * 3) + '" fill="#f4b400" fill-opacity=".55" stroke="var(--ink)" stroke-width="1"/>'; });
+      return o + t(365, 135, 'Irregular') + t(365, 150, 'no clear shape', 'middle', 'cap') + '</svg>';
+    },
+    spiralParts: function () {
+      var cx = 190, cy = 160, o = '<svg viewBox="0 0 540 330" role="img" aria-label="Face-on view of a spiral galaxy with labeled parts: central bulge, spiral arms, disk, halo, and the Sun in a spiral arm about two-thirds of the way out from the center.">';
+      o += '<circle cx="' + cx + '" cy="' + cy + '" r="148" fill="none" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="5 5"/>';
+      o += '<circle cx="' + cx + '" cy="' + cy + '" r="128" fill="#8fb0ff" fill-opacity=".12"/>';
+      [0, Math.PI].forEach(function (ph) {
+        var p = [];
+        for (var th = 0; th <= 3.4; th += 0.1) { var r = 34 + 27 * th; p.push((cx + r * Math.cos(th + ph)).toFixed(1) + ',' + (cy + r * Math.sin(th + ph)).toFixed(1)); }
+        o += '<polyline points="' + p.join(' ') + '" fill="none" stroke="#5b8cff" stroke-opacity=".35" stroke-width="18" stroke-linecap="round"/><polyline points="' + p.join(' ') + '" fill="none" stroke="#3a63c9" stroke-width="3" stroke-linecap="round"/>';
+      });
+      o += '<circle cx="' + cx + '" cy="' + cy + '" r="20" fill="#ffd84a" stroke="var(--ink)" stroke-width="1.5"/>';
+      [[30, 92], [330, 70], [60, 250], [300, 290], [40, 160], [345, 200]].forEach(function (p) { o += '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="4" fill="#f4b400" stroke="var(--ink)" stroke-width="1"/>'; });
+      var sx = cx + 86 * Math.cos(-1.05), sy = cy + 86 * Math.sin(-1.05);
+      o += '<circle cx="' + sx.toFixed(1) + '" cy="' + sy.toFixed(1) + '" r="6" class="hl"/>';
+      function lab(x1, y1, x2, y2, s1, s2) { return '<line x1="' + x1 + '" y1="' + y1 + '" x2="' + x2 + '" y2="' + y2 + '" stroke="var(--ink)" stroke-width="1.2"/>' + t(x2 + 4, y2 + 4, s1, 'start') + (s2 ? t(x2 + 4, y2 + 18, s2, 'start', 'cap') : ''); }
+      o += lab(sx + 6, sy - 2, 352, 40, 'Sun (our solar system)', 'in an arm, ≈ 2/3 of the way out');
+      o += lab(cx + 18, cy - 8, 352, 112, 'Central bulge', 'old stars, black hole');
+      o += lab(cx + 108, cy + 62, 352, 236, 'Spiral arm', 'young blue stars, gas, dust');
+      o += lab(cx + 120, cy + 100, 352, 282, 'Halo', 'old stars, globular clusters');
+      o += t(cx, 324, 'disk = the flat, spinning part that holds the arms', 'middle', 'cap');
+      return o + '</svg>';
+    },
+    milkySide: function () {
+      return '<svg viewBox="0 0 460 222" role="img" aria-label="Side view of the Milky Way: a thin flat disk about 100,000 light-years across with a central bulge, surrounded by a halo with globular clusters. The Sun is in the disk about 26,000 light-years from the center.">' +
+        '<ellipse cx="230" cy="100" rx="215" ry="80" fill="none" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="5 5"/>' +
+        '<ellipse cx="230" cy="100" rx="190" ry="9" fill="#8fb0ff" fill-opacity=".5" stroke="var(--ink)" stroke-width="1"/>' +
+        '<ellipse cx="230" cy="100" rx="38" ry="24" fill="#ffd84a" stroke="var(--ink)" stroke-width="1.5"/>' +
+        [[70, 50], [390, 45], [120, 160], [350, 150], [230, 30]].map(function (p) { return '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="4" fill="#f4b400" stroke="var(--ink)"/>'; }).join('') +
+        '<circle cx="328" cy="100" r="6" class="hl"/>' + t(328, 84, 'Sun') +
+        arrow(236, 122, 324, 122, 'f') + arrow(324, 122, 236, 122, 'f') + t(280, 138, '≈ 26,000 ly', 'middle', 'lbl') +
+        arrow(230, 198, 40, 198, 'n') + arrow(230, 198, 420, 198, 'n') + t(230, 214, 'disk ≈ 100,000 light-years across', 'middle', 'cap') +
+        t(230, 104, 'bulge', 'middle', 'cap') + t(52, 30, 'halo', 'start', 'lbl') + t(415, 120, 'disk', 'end', 'lbl') + '</svg>';
+    },
+    gx: function (ty) {
+      var o = '<svg viewBox="0 0 120 90" role="img" aria-label="' + ty + ' galaxy" style="max-width:140px">';
+      if (ty === 'spiral') {
+        [0, Math.PI].forEach(function (ph) { var p = []; for (var th = 0; th <= 3.3; th += 0.15) { var r = 8 + 9.5 * th; p.push((60 + r * Math.cos(th + ph)).toFixed(1) + ',' + (45 + r * Math.sin(th + ph) * 0.95).toFixed(1)); } o += '<polyline points="' + p.join(' ') + '" fill="none" stroke="#5b8cff" stroke-opacity=".4" stroke-width="9" stroke-linecap="round"/><polyline points="' + p.join(' ') + '" fill="none" stroke="#3a63c9" stroke-width="2" stroke-linecap="round"/>'; });
+        o += '<circle cx="60" cy="45" r="9" fill="#ffd84a" stroke="var(--ink)" stroke-width="1"/>';
+      } else if (ty === 'elliptical') {
+        o += '<ellipse cx="60" cy="45" rx="48" ry="30" fill="#f4b400" fill-opacity=".3" stroke="var(--ink)" stroke-width="1.5"/><ellipse cx="60" cy="45" rx="28" ry="17" fill="#f08a24" fill-opacity=".45"/><ellipse cx="60" cy="45" rx="10" ry="6" fill="#e8562a" fill-opacity=".7"/>';
+      } else {
+        [[30, 30, 9], [48, 22, 6], [62, 40, 11], [44, 56, 7], [80, 28, 5], [86, 58, 9], [66, 68, 6], [24, 62, 5], [98, 44, 4]].forEach(function (p) { o += '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="' + p[2] + '" fill="#8fb0ff" fill-opacity=".6" stroke="var(--ink)" stroke-width="1"/>'; });
+      }
+      return o + '</svg>';
+    },
+    graph: function () {
+      return '<svg viewBox="0 0 440 200" role="img" aria-label="A line graph with a title, the independent variable on the x-axis and the dependent variable on the y-axis, both labeled with units.">' +
+        t(230, 16, 'Title: Effect of Ramp Height on Car Speed') + '<line x1="70" y1="160" x2="410" y2="160" stroke="var(--ink)" stroke-width="2"/><line x1="70" y1="160" x2="70" y2="30" stroke="var(--ink)" stroke-width="2"/>' +
+        '<polyline class="wv" points="70,150 140,128 210,104 280,80 350,58"/>' + [[140, 128], [210, 104], [280, 80], [350, 58]].map(function (p) { return dot(p[0], p[1]); }).join('') +
+        t(240, 182, 'x-axis: Independent variable, ramp height (cm)') + '<text class="lbl" x="34" y="95" text-anchor="middle" transform="rotate(-90 34 95)">y: Dependent, speed (m/s)</text>' + t(240, 196, 'each point = the MEAN of 3 trials', 'middle', 'cap') + '</svg>';
+    },
+    meniscus: function () {
+      return '<svg viewBox="0 0 440 150" role="img" aria-label="Reading a graduated cylinder at eye level from the bottom of the meniscus.">' +
+        '<rect class="obj" x="150" y="10" width="70" height="130" rx="4" style="fill:var(--surface)"/>' +
+        '<path d="M152 70 Q185 92 218 70 L218 138 L152 138Z" fill="#7fb6e8" opacity=".7"/>' +
+        [30, 50, 70, 90, 110, 130].map(function (y, i) { return '<line x1="150" y1="' + y + '" x2="' + (i % 2 ? 165 : 172) + '" y2="' + y + '" stroke="var(--ink)" stroke-width="1.5"/>'; }).join('') +
+        '<line x1="60" y1="82" x2="300" y2="82" stroke="var(--force)" stroke-width="2" stroke-dasharray="5 4"/><circle cx="50" cy="82" r="10" class="obj"/><circle cx="53" cy="82" r="3" fill="var(--ink)"/>' +
+        t(250, 74, 'read the BOTTOM', 'start', 'lbl') + t(250, 98, 'of the meniscus', 'start', 'lbl') + t(50, 110, 'eye level', 'middle', 'cap') + '</svg>';
+    }
+  };
+
+  /* ---------- study guide content ---------- */
+  var UNITS = [
+    { id: 'mat', n: 'Matter & Chemical Reactions', short: 'Matter', teks: [
+      { k: '8.6A', name: 'Classifying matter', st: 'Explain by modeling how matter is classified as elements, compounds, homogeneous mixtures or heterogeneous mixtures.', fig: 'matter',
+        table: [['Type', 'What it is', 'Examples'], ['Element', 'Only one kind of atom. Found on the periodic table.', 'Oxygen (O₂), iron (Fe), gold (Au)'], ['Compound', 'Two or more elements chemically bonded in a fixed ratio.', 'Water (H₂O), carbon dioxide (CO₂), salt (NaCl)'], ['Homogeneous mixture', 'Mixed evenly; looks the same throughout. Also called a solution.', 'Salt water, air, sweet tea'], ['Heterogeneous mixture', 'Not evenly mixed; you can see the different parts.', 'Trail mix, salad, sand in water']],
+        pts: ['Elements and compounds are <strong>pure substances</strong>.', 'Mixtures are combined physically, so they can be separated by physical means such as filtering, evaporating or using a magnet.'],
+        avoid: 'In a particle model, atoms <strong>bonded together the same way</strong> mean a compound. Different particles that are <strong>not bonded</strong> mean a mixture.' },
+      { k: '8.6B', name: 'Atoms in chemical reactions', st: 'Use the periodic table to identify the atoms involved in chemical reactions.',
+        pts: ['Each box on the periodic table shows the <strong>symbol</strong>, <strong>atomic number</strong> (number of protons) and <strong>atomic mass</strong>.', 'A symbol starts with one capital letter. <strong>Co</strong> is cobalt, but <strong>CO</strong> is carbon and oxygen.', 'A <strong>subscript</strong> (small number) tells how many of the atom just before it. H₂O has 2 H and 1 O.', 'A <strong>coefficient</strong> (big number in front) multiplies the whole formula. 3H₂O has 6 H and 3 O.', 'Example: NaHCO₃ (baking soda) contains sodium, hydrogen, carbon and oxygen.'],
+        avoid: 'Count atoms as coefficient × subscript. No subscript means 1 atom.' },
+      { k: '8.6E', name: 'Conservation of mass', st: 'Investigate how mass is conserved in chemical reactions and relate conservation of mass to the rearrangement of atoms using chemical equations, including photosynthesis.', fig: 'photo',
+        pts: ['In a chemical reaction, atoms are <strong>rearranged</strong>. They are not created or destroyed, so mass before = mass after.', '<strong>Reactants</strong> are on the left of the arrow. <strong>Products</strong> are on the right.', 'Photosynthesis: <strong>6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂</strong>, using light energy. Plants take in carbon dioxide and water and make glucose and oxygen.', 'If mass seems to disappear, like fizzing in an open cup, a <strong>gas escaped</strong>. In a closed container the mass stays the same.'],
+        avoid: 'Mass is never “lost” in a reaction. If the numbers change, look for a gas leaving an open container.' },
+      { k: '8.6C', name: 'Properties of water', st: 'Describe the properties of cohesion, adhesion and surface tension in water and relate them to droplets, transport in plants and insects walking on water.',
+        pts: ['Water molecules are <strong>polar</strong>, slightly negative on the oxygen end and slightly positive on the hydrogen ends, so they attract.', '<strong>Cohesion</strong>: water sticks to water. That is why water forms round <strong>droplets</strong>.', '<strong>Adhesion</strong>: water sticks to other materials, like glass, paper towels or plant tubes.', '<strong>Surface tension</strong>: cohesion at the surface makes a thin “skin.” It lets <strong>water striders walk on water</strong> and a paper clip float.', 'Plants move water up through the <strong>xylem</strong> by <strong>capillary action</strong>: adhesion pulls water up the tube walls and cohesion pulls the rest of the water along.'],
+        avoid: '<strong>Co</strong>hesion = <strong>co</strong>-workers, the same kind sticking together. <strong>Ad</strong>hesion = <strong>ad</strong>ding something different.' },
+      { k: '8.6D', name: 'Acids and bases', st: 'Compare and contrast the properties of acids and bases, including pH relative to water.', fig: 'ph',
+        table: [['', 'Acids', 'Bases'], ['pH', 'Below 7', 'Above 7'], ['Taste and feel', 'Sour', 'Bitter, slippery'], ['Litmus paper', 'Blue turns red', 'Red turns blue'], ['Ions released in water', 'H⁺ (hydrogen ions)', 'OH⁻ (hydroxide ions)'], ['Examples', 'Lemon juice, vinegar, stomach acid', 'Baking soda, soap, ammonia, bleach']],
+        pts: ['The pH scale goes from <strong>0 to 14</strong>. Pure water is <strong>7, neutral</strong>.', 'Each step on the scale is <strong>10 times</strong> stronger. pH 3 is 10 times more acidic than pH 4 and 100 times more acidic than pH 5.'],
+        avoid: 'A <strong>lower</strong> pH means a <strong>stronger acid</strong>, not a weaker one.' }
+    ] },
+    { id: 'frc', n: 'Force & Motion', short: 'Force & motion', teks: [
+      { k: '8.7A', name: "Newton's second law", st: "Calculate and analyze how the acceleration of an object depends on the net force acting on it and its mass, using Newton's Second Law of Motion.", formula: 'F = m × a  ·  a = F ÷ m  ·  m = F ÷ a', fig: 'fma', fig2: 'net',
+        pts: ['Force is in <strong>newtons (N)</strong>, mass in <strong>kilograms (kg)</strong>, acceleration in <strong>m/s²</strong>.', '<strong>More force</strong> gives more acceleration. <strong>More mass</strong> gives less acceleration.', '<strong>Net force</strong>: add forces going the same direction, subtract forces going opposite directions.', 'Balanced forces (net force = 0 N) mean no change in motion.', 'Example: a 10 kg cart pushed with 50 N: a = 50 ÷ 10 = <strong>5 m/s²</strong>.'],
+        avoid: 'Use the <strong>net</strong> force, not just the biggest force. And if the mass doubles with the same force, the acceleration is cut in <strong>half</strong>.' },
+      { k: '8.7B', name: "Newton's three laws together", st: "Investigate and describe how Newton's three laws of motion act at the same time in systems such as vehicle restraints, sports, amusement park rides, Earth's tectonic activities and rocket launches.", fig: 'rocket',
+        pts: ['<strong>1st law (inertia)</strong>: an object at rest stays at rest and an object in motion stays in motion until an unbalanced force acts on it.', '<strong>2nd law</strong>: F = m × a.', '<strong>3rd law</strong>: for every action there is an equal and opposite reaction. The two forces act on <strong>different</strong> objects.'],
+        table: [['System', '1st law', '2nd law', '3rd law'], ['Car crash and seat belt', 'Your body keeps moving forward', 'A large force stops your mass fast; airbags spread out the stop', 'Belt pushes on you, you push on belt'], ['Rocket launch', 'Rocket stays on the pad until thrust beats gravity', 'More thrust or less mass, more acceleration', 'Gas pushed down, rocket pushed up'], ['Kicking a soccer ball', 'Ball stays still until kicked', 'Harder kick, more acceleration', 'Foot pushes ball, ball pushes foot'], ['Roller coaster', 'Riders feel pushed outward on turns', 'Heavier cars need more force to speed up', 'Track pushes car, car pushes track'], ['Tectonic plates', 'Plates stay put until forces from mantle convection act', 'Bigger forces, more plate movement', 'Colliding plates push on each other equally']],
+        avoid: 'Seat belts and “keeps moving” point to the <strong>1st law</strong>. Pushing back, like a rocket, points to the <strong>3rd law</strong>. A calculation points to the <strong>2nd law</strong>.' }
+    ] },
+    { id: 'wav', n: 'Waves & the EM Spectrum', short: 'Waves', teks: [
+      { k: '8.8A', name: 'Amplitude, frequency, wavelength', st: 'Compare the characteristics of amplitude, frequency and wavelength in transverse waves, including the electromagnetic spectrum.', fig: 'wave', fig2: 'spec',
+        pts: ['In a <strong>transverse wave</strong>, the medium moves up and down, <strong>perpendicular</strong> to the direction the wave travels. A wave carries <strong>energy</strong>, not matter.', '<strong>Amplitude</strong>: distance from the resting point to a crest. Bigger amplitude, <strong>more energy</strong>.', '<strong>Wavelength</strong>: distance from one crest to the next crest.', '<strong>Frequency</strong>: number of waves that pass a point each second, in <strong>hertz (Hz)</strong>.', 'Electromagnetic waves need no medium and all travel at the speed of light in space. <strong>Higher frequency = shorter wavelength = more energy.</strong>', 'Order from low to high energy: Radio, Microwave, Infrared, Visible, Ultraviolet, X-ray, Gamma. Trick: <em>Raging Martians Invaded Venus Using X-ray Guns</em>.'],
+        avoid: 'Frequency and wavelength move in <strong>opposite</strong> directions. Amplitude is measured from the <strong>resting point</strong>, not trough to crest.' },
+      { k: '8.8B', name: 'Uses of EM waves', st: 'Explain the use of electromagnetic waves in radiation therapy, wireless technologies, fiber optics, microwaves, ultraviolet sterilization, astronomical observations and X-rays.',
+        table: [['Use', 'Wave', 'How it works'], ['Wireless (radio, Wi-Fi, cell, Bluetooth)', 'Radio waves and microwaves', 'Carry signals through air and space with no wires'], ['Microwave oven', 'Microwaves', 'Water in food absorbs them and vibrates, which heats the food'], ['Fiber optics', 'Visible light and infrared', 'Pulses of light bounce along inside thin glass fibers'], ['UV sterilization', 'Ultraviolet', 'Damages the DNA of germs on tools, air and water'], ['X-ray images', 'X-rays', 'Pass through soft tissue but are absorbed by bone'], ['Radiation therapy', 'Gamma rays and high-energy X-rays', 'High energy destroys cancer cells'], ['Astronomy', 'The whole spectrum', 'Radio, infrared, visible and X-ray telescopes each show different details']],
+        pts: [],
+        avoid: 'The higher the energy (UV, X-rays, gamma rays), the more it can damage cells. That is why it can kill germs and cancer, and why you wear a lead apron for X-rays.' }
+    ] },
+    { id: 'spc', n: 'Space', short: 'Space', teks: [
+      { k: '8.9A', name: 'Star life cycle and the H-R diagram', st: 'Describe the life cycle of stars and compare and classify stars using the Hertzsprung-Russell diagram.', fig: 'life', fig2: 'hr',
+        pts: ['Every star begins in a <strong>nebula</strong> (cloud of gas and dust), becomes a <strong>protostar</strong>, then a <strong>main-sequence star</strong> that fuses hydrogen into helium.', '<strong>Average star like the Sun</strong>: red giant, planetary nebula, then <strong>white dwarf</strong>.', '<strong>Massive star</strong>: red supergiant, <strong>supernova</strong>, then <strong>neutron star</strong> or <strong>black hole</strong>.', 'The H-R diagram plots <strong>temperature</strong> on the x-axis (hottest on the <strong>left</strong>) and <strong>luminosity</strong> (brightness) on the y-axis.', 'Blue stars are hottest, red stars are coolest. About 90% of stars are on the main sequence. The Sun is a medium, yellow main-sequence star, about 5,800 K.'],
+        avoid: 'Top right = cool but very bright (giants). Bottom left = hot but dim (white dwarfs). The temperature axis runs <strong>backward</strong>, hot to cool.' },
+      { k: '8.9B', name: 'Galaxies', st: "Categorize galaxies as spiral, elliptical and irregular and locate Earth's solar system within the Milky Way galaxy.",
+        pts: ['A <strong>galaxy</strong> is a huge system of stars, gas, dust and planets held together by <strong>gravity</strong>. Scientists sort galaxies into three types by their <strong>shape</strong>.', '<strong>Spiral</strong>: flat, spinning disk with a bright <strong>central bulge</strong> and <strong>arms</strong> that wind out from the center. Lots of gas, dust and <strong>new stars</strong> forming in the arms.', '<strong>Elliptical</strong>: round to football-shaped, no arms. Mostly <strong>old</strong>, red and yellow stars, very little gas or dust, so almost <strong>no new stars</strong> form.', '<strong>Irregular</strong>: <strong>no definite shape</strong>. Often small, with lots of gas and dust and many young stars. Their shape is often pulled apart by the gravity of a nearby galaxy.'],
+        more0: true,
+        more: '<h3 class="h3">Parts of a spiral galaxy</h3><div class="fig">' + FIG.spiralParts() + '</div>' +
+          '<div class="tbl"><table><thead><tr><th>Part</th><th>What it is</th></tr></thead><tbody>' +
+          '<tr><td>Central bulge</td><td>Bright, crowded ball of mostly <strong>old</strong> stars at the center. A supermassive black hole sits in the middle.</td></tr>' +
+          '<tr><td>Disk</td><td>The flat, spinning part of the galaxy that holds the arms.</td></tr>' +
+          '<tr><td>Spiral arms</td><td>Curved arms with <strong>young, hot blue stars</strong>, gas, dust and nebulae. This is where most <strong>new stars form</strong>.</td></tr>' +
+          '<tr><td>Halo</td><td>A huge, faint sphere around the disk with old stars and <strong>globular clusters</strong> (tight balls of old stars).</td></tr></tbody></table></div>' +
+          '<h3 class="h3">Our home: the Milky Way</h3><div class="fig">' + FIG.milkySide() + '</div>' +
+          '<ul><li>The Milky Way is a <strong>spiral galaxy</strong>.</li>' +
+          '<li>It is about <strong>100,000 light-years across</strong> but only about 1,000 light-years thick in the disk, like a flat dinner plate with a bump in the middle.</li>' +
+          '<li>It holds roughly <strong>100 to 400 billion stars</strong>. The Sun is just one of them.</li>' +
+          '<li>At its center is a <strong>supermassive black hole</strong>.</li>' +
+          '<li>Our solar system is in one of the <strong>spiral arms</strong>, about <strong>26,000 light-years</strong> from the center, roughly <strong>two-thirds of the way out</strong>. We are <strong>not</strong> in the center.</li>' +
+          '<li>The whole galaxy spins. The Sun takes about <strong>230 million years</strong> to make one trip around the center.</li>' +
+          '</ul>' +
+          '<details class="acc"><summary>Why does the Milky Way look like a band of light in the night sky?</summary><div class="in2"><p>We live <strong>inside</strong> the flat disk. When we look along the disk, we see the light of billions of distant stars blended together into a hazy band. When we look up or down out of the disk, we see far fewer stars. That is also how scientists know the Milky Way is a flat spiral even though we cannot take a picture of it from outside.</p></div></details>',
+        avoid: 'We are <strong>not</strong> at the center of the Milky Way. Also, elliptical does <strong>not</strong> mean “young”: ellipticals are full of <strong>old</strong> stars and make few new ones. Spirals and irregulars are the ones with lots of gas, dust and new stars.' },
+      { k: '8.9C', name: 'Origin of the universe', st: 'Research and analyze scientific data used as evidence to develop scientific theories that describe the origin of the universe.',
+        pts: ['The <strong>Big Bang theory</strong>: the universe began about <strong>13.8 billion years ago</strong> as an extremely hot, dense point and has been expanding ever since.', 'Evidence 1, <strong>redshift</strong>: light from distant galaxies is stretched toward red, so they are moving away. Edwin Hubble showed the universe is expanding.', 'Evidence 2, <strong>cosmic microwave background (CMB) radiation</strong>: faint leftover energy from the early universe, found in every direction (discovered in 1965).', 'Evidence 3: the large amounts of <strong>hydrogen and helium</strong> in the universe match Big Bang predictions.', 'A scientific <strong>theory</strong> is a well-tested explanation supported by lots of evidence. It is not a guess.'],
+        avoid: 'Redshift means moving <strong>away</strong>. Blueshift would mean moving toward us.' }
+    ] }
+  ];
+
+  var VOCAB = [
+    ['mat', '8.6A', 'Element', 'A pure substance made of only one kind of atom.'],
+    ['mat', '8.6A', 'Compound', 'Two or more elements chemically bonded in a fixed ratio.'],
+    ['mat', '8.6A', 'Homogeneous mixture', 'A mixture that looks the same throughout; a solution.'],
+    ['mat', '8.6A', 'Heterogeneous mixture', 'A mixture where you can see the different parts.'],
+    ['mat', '8.6B', 'Atomic number', 'The number of protons in an atom. It identifies the element.'],
+    ['mat', '8.6B', 'Subscript', 'Small number telling how many atoms of the element before it.'],
+    ['mat', '8.6B', 'Coefficient', 'Number in front of a formula that multiplies the whole formula.'],
+    ['mat', '8.6E', 'Reactants', 'Substances you start with in a reaction; left of the arrow.'],
+    ['mat', '8.6E', 'Products', 'Substances made by a reaction; right of the arrow.'],
+    ['mat', '8.6E', 'Law of conservation of mass', 'Matter is not created or destroyed in a chemical reaction.'],
+    ['mat', '8.6E', 'Photosynthesis', '6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂. Plants use light to make glucose and oxygen.'],
+    ['mat', '8.6C', 'Cohesion', 'Water molecules sticking to each other.'],
+    ['mat', '8.6C', 'Adhesion', 'Water sticking to a different substance.'],
+    ['mat', '8.6C', 'Surface tension', 'A “skin” on the water’s surface caused by cohesion.'],
+    ['mat', '8.6C', 'Capillary action', 'Water moving up narrow tubes because of adhesion and cohesion.'],
+    ['mat', '8.6D', 'Acid', 'Substance with pH below 7. Sour; turns blue litmus red.'],
+    ['mat', '8.6D', 'Base', 'Substance with pH above 7. Bitter and slippery; turns red litmus blue.'],
+    ['mat', '8.6D', 'Neutral', 'pH of exactly 7, like pure water.'],
+    ['mat', '8.6D', 'Indicator', 'A substance that changes color to show pH, like litmus paper.'],
+    ['frc', '8.7A', 'Force', 'A push or pull, measured in newtons (N).'],
+    ['frc', '8.7A', 'Net force', 'The total of all forces acting on an object.'],
+    ['frc', '8.7A', 'Acceleration', 'Change in speed or direction over time, in m/s².'],
+    ['frc', '8.7A', 'Newton’s second law', 'F = m × a. Acceleration depends on net force and mass.'],
+    ['frc', '8.7B', 'Inertia', 'An object’s tendency to resist a change in motion. Newton’s first law.'],
+    ['frc', '8.7B', 'Newton’s third law', 'For every action force there is an equal and opposite reaction force.'],
+    ['frc', '8.7B', 'Unbalanced force', 'Forces that do not cancel out; they cause acceleration.'],
+    ['wav', '8.8A', 'Transverse wave', 'A wave where the medium moves perpendicular to the wave’s direction.'],
+    ['wav', '8.8A', 'Amplitude', 'Height from the resting point to a crest. Bigger means more energy.'],
+    ['wav', '8.8A', 'Wavelength', 'Distance from one crest to the next crest.'],
+    ['wav', '8.8A', 'Frequency', 'Number of waves passing a point each second, in hertz (Hz).'],
+    ['wav', '8.8A', 'Electromagnetic spectrum', 'All EM waves in order: radio, microwave, infrared, visible, ultraviolet, X-ray, gamma.'],
+    ['wav', '8.8B', 'Fiber optics', 'Thin glass strands that carry data as pulses of light.'],
+    ['wav', '8.8B', 'UV sterilization', 'Using ultraviolet light to damage the DNA of germs.'],
+    ['wav', '8.8B', 'Radiation therapy', 'Using high-energy X-rays or gamma rays to destroy cancer cells.'],
+    ['spc', '8.9A', 'Nebula', 'A cloud of gas and dust where stars form.'],
+    ['spc', '8.9A', 'Main sequence', 'The longest stage of a star’s life, fusing hydrogen; the diagonal band on the H-R diagram.'],
+    ['spc', '8.9A', 'White dwarf', 'The hot, dim leftover core of an average star like the Sun.'],
+    ['spc', '8.9A', 'Supernova', 'The huge explosion at the end of a massive star’s life.'],
+    ['spc', '8.9A', 'H-R diagram', 'Graph of stars by temperature (x-axis) and luminosity (y-axis).'],
+    ['spc', '8.9A', 'Luminosity', 'The total amount of light energy a star gives off.'],
+    ['spc', '8.9B', 'Spiral galaxy', 'A flat, rotating galaxy with arms and a central bulge, like the Milky Way.'],
+    ['spc', '8.9B', 'Elliptical galaxy', 'A round or oval galaxy of mostly old stars with little gas or dust.'],
+    ['spc', '8.9B', 'Irregular galaxy', 'A galaxy with no clear shape.'],
+    ['spc', '8.9B', 'Light-year', 'The distance light travels in one year.'],
+    ['spc', '8.9B', 'Galaxy', 'A huge system of stars, gas, dust and planets held together by gravity.'],
+    ['spc', '8.9B', 'Central bulge', 'The bright, crowded center of a spiral galaxy, made of mostly old stars.'],
+    ['spc', '8.9B', 'Spiral arms', 'Curved arms of a spiral galaxy with young blue stars, gas and dust, where new stars form.'],
+    ['spc', '8.9B', 'Halo', 'The faint sphere around a galaxy’s disk containing old stars and globular clusters.'],
+    ['spc', '8.9C', 'Big Bang theory', 'The universe began about 13.8 billion years ago and has been expanding ever since.'],
+    ['spc', '8.9C', 'Redshift', 'Light stretched to longer wavelengths because the source is moving away.'],
+    ['spc', '8.9C', 'Cosmic microwave background', 'Leftover radiation from the early universe, found in every direction.']
+  ];
+
+  /* ---------- practice quiz bank ---------- */
+  var QUIZ = [
+    { u: 'mat', k: '8.6A', q: 'Salt completely dissolved in water is an example of a…', c: 'homogeneous mixture', why: 'It looks the same throughout, and the salt and water are not bonded. It is a solution.',
+      w: [{ t: 'element', why: 'Salt water contains more than one kind of atom.' }, { t: 'compound', why: 'The salt and water are mixed, not chemically bonded. You can get the salt back by evaporating the water.' }, { t: 'heterogeneous mixture', why: 'You cannot see separate parts in salt water.' }] },
+    { u: 'mat', k: '8.6A', q: 'Carbon dioxide (CO₂) is classified as a(n)…', c: 'compound', why: 'Carbon and oxygen are chemically bonded in a fixed 1 to 2 ratio.',
+      w: [{ t: 'element', why: 'CO₂ has two kinds of atoms.' }, { t: 'homogeneous mixture', why: 'The atoms are bonded, so it is a pure substance, not a mixture.' }, { t: 'heterogeneous mixture', why: 'CO₂ is a single substance, not a mixture.' }] },
+    { u: 'mat', k: '8.6B', q: 'How many total atoms are in 2H₂O?', c: '6', why: '2 × (2 H + 1 O) = 4 H + 2 O = 6 atoms.',
+      w: [{ t: '3', why: 'That is one water molecule. The coefficient 2 means two molecules.' }, { t: '4', why: 'That counts only the hydrogen atoms.' }, { t: '8', why: 'Multiply the coefficient by each subscript: 4 H and 2 O.' }] },
+    { u: 'mat', k: '8.6B', q: 'On the periodic table, the atomic number tells the number of…', c: 'protons', why: 'Each element has its own number of protons, which is its atomic number.',
+      w: [{ t: 'neutrons', why: 'Neutrons can vary. The atomic number counts protons.' }, { t: 'molecules', why: 'The periodic table describes atoms, not molecules.' }, { t: 'compounds it forms', why: 'The atomic number has nothing to do with how many compounds there are.' }] },
+    { u: 'mat', k: '8.6E', q: 'What are the products of photosynthesis?', c: 'Glucose and oxygen', why: '6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂. Glucose (C₆H₁₂O₆) and oxygen are made.',
+      w: [{ t: 'Carbon dioxide and water', why: 'Those are the reactants the plant takes in.' }, { t: 'Oxygen and water', why: 'Water is a reactant, not a product.' }, { t: 'Glucose and carbon dioxide', why: 'Carbon dioxide is used up, not made.' }] },
+    { u: 'mat', k: '8.6E', q: 'In 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂, how many oxygen atoms are on each side?', c: '18', why: 'Left: 12 (in 6CO₂) + 6 (in 6H₂O) = 18. Right: 6 + 12 = 18.',
+      w: [{ t: '6', why: 'That counts only part of one side.' }, { t: '12', why: 'You need to add the oxygen in both molecules on each side.' }, { t: '24', why: 'Recount: the total on each side is 18.' }] },
+    { u: 'mat', k: '8.6E', q: 'Baking soda and vinegar react in an open cup, and the balance shows less mass afterward. Why?', c: 'A gas (carbon dioxide) escaped into the air.', why: 'Atoms are not destroyed. The gas product left the open cup, so the balance could not measure it.',
+      w: [{ t: 'Some atoms were destroyed.', why: 'Atoms are never destroyed in a chemical reaction.' }, { t: 'Mass is not conserved in chemical reactions.', why: 'Mass is always conserved. The missing mass is in the gas.' }, { t: 'The reaction turned mass into heat.', why: 'Ordinary chemical reactions do not turn measurable mass into heat. The gas escaped.' }] },
+    { u: 'mat', k: '8.6C', q: 'Water moves up the thin tubes (xylem) in a plant’s stem mostly because of…', c: 'adhesion and cohesion (capillary action)', why: 'Water sticks to the tube walls (adhesion) and to itself (cohesion), so it climbs up.',
+      w: [{ t: 'gravity', why: 'Gravity pulls water down, not up.' }, { t: 'surface tension only', why: 'Surface tension alone does not lift water up a tube. Adhesion is needed too.' }, { t: 'the pH of the soil', why: 'pH does not move water up a stem.' }] },
+    { u: 'mat', k: '8.6C', q: 'Water forms round droplets on wax paper because of…', c: 'cohesion', why: 'Water molecules attract each other and pull into a bead.',
+      w: [{ t: 'adhesion', why: 'Water does not stick well to wax, so adhesion is weak here.' }, { t: 'evaporation', why: 'Evaporation would make the drop smaller, not rounder.' }, { t: 'a high pH', why: 'pH does not cause droplets to form.' }] },
+    { u: 'mat', k: '8.6D', q: 'A pH 3 solution is how many times more acidic than a pH 5 solution?', c: '100 times', why: 'Each pH step is 10 times. Two steps: 10 × 10 = 100.',
+      w: [{ t: '2 times', why: 'The pH scale is not counted by simple subtraction.' }, { t: '10 times', why: 'That is one step. pH 3 and pH 5 are two steps apart.' }, { t: '1,000 times', why: 'That would be three steps apart.' }] },
+    { u: 'frc', k: '8.7A', q: 'A 10 kg cart is pushed with a net force of 50 N. What is its acceleration?', c: '5 m/s²', why: 'a = F ÷ m = 50 ÷ 10 = 5 m/s².',
+      w: [{ t: '0.2 m/s²', why: 'That is m ÷ F. Divide force by mass.' }, { t: '40 m/s²', why: 'Subtracting is not part of F = m × a.' }, { t: '500 m/s²', why: 'That is F × m. Divide force by mass to get acceleration.' }] },
+    { u: 'frc', k: '8.7A', q: 'What net force is needed to accelerate a 2 kg ball at 3 m/s²?', c: '6 N', why: 'F = m × a = 2 × 3 = 6 N.',
+      w: [{ t: '1.5 N', why: 'That is 3 ÷ 2. To find force, multiply.' }, { t: '5 N', why: 'Adding is not part of the formula. Multiply mass by acceleration.' }, { t: '0.67 N', why: 'That is 2 ÷ 3. Multiply instead.' }] },
+    { u: 'frc', k: '8.7A', q: 'The same force pushes two carts. Cart B has twice the mass of Cart A. How does Cart B’s acceleration compare?', c: 'It is half as much.', why: 'a = F ÷ m. Double the mass with the same force gives half the acceleration.',
+      w: [{ t: 'It is twice as much.', why: 'More mass means less acceleration, not more.' }, { t: 'It is the same.', why: 'Mass changes the acceleration when force stays the same.' }, { t: 'It is zero.', why: 'The force still makes it accelerate, just less.' }] },
+    { u: 'frc', k: '8.7A', q: 'A box has 30 N pushing right and 10 N pushing left. What is the net force?', c: '20 N to the right', why: 'Forces in opposite directions subtract: 30 − 10 = 20 N, toward the bigger force.',
+      w: [{ t: '40 N to the right', why: 'Only forces in the same direction add.' }, { t: '20 N to the left', why: 'The bigger force points right, so the net force points right.' }, { t: '0 N', why: 'The forces are not equal, so they are unbalanced.' }] },
+    { u: 'frc', k: '8.7A', q: 'A 1,000 kg car accelerates at 2 m/s². What net force acts on it?', c: '2,000 N', why: 'F = m × a = 1,000 × 2 = 2,000 N.',
+      w: [{ t: '500 N', why: 'That is 1,000 ÷ 2. Multiply to find force.' }, { t: '1,002 N', why: 'Do not add. Multiply mass by acceleration.' }, { t: '0.002 N', why: 'That is 2 ÷ 1,000. Multiply instead.' }] },
+    { u: 'frc', k: '8.7B', q: 'In a sudden stop, your body keeps moving forward until the seat belt stops you. Which law is this?', c: 'Newton’s first law (inertia)', why: 'An object in motion stays in motion until an unbalanced force (the seat belt) acts on it.',
+      w: [{ t: 'Newton’s second law', why: 'The second law is about calculating F = m × a.' }, { t: 'Newton’s third law', why: 'The third law is about action–reaction pairs.' }, { t: 'Conservation of mass', why: 'That is about chemical reactions.' }] },
+    { u: 'frc', k: '8.7B', q: 'A rocket pushes hot gas downward, and the gas pushes the rocket upward. Which law is this?', c: 'Newton’s third law', why: 'Action and reaction forces are equal in size and opposite in direction.',
+      w: [{ t: 'Newton’s first law', why: 'The first law is about inertia.' }, { t: 'Newton’s second law', why: 'The second law is about how much acceleration a force causes.' }, { t: 'Surface tension', why: 'Surface tension is a property of water.' }] },
+    { u: 'frc', k: '8.7B', q: 'As a rocket burns fuel, its mass decreases. With the same thrust, what happens to its acceleration?', c: 'It increases.', why: 'a = F ÷ m. Less mass with the same force gives more acceleration (second law).',
+      w: [{ t: 'It decreases.', why: 'Less mass means more acceleration, not less.' }, { t: 'It stays the same.', why: 'Changing the mass changes the acceleration.' }, { t: 'It becomes zero.', why: 'The thrust is still an unbalanced force.' }] },
+    { u: 'frc', k: '8.7B', q: 'When a soccer player kicks a ball, the ball pushes back on the player’s foot. How do the two forces compare?', c: 'They are equal in size and opposite in direction.', why: 'Newton’s third law: action–reaction forces are always equal and opposite.',
+      w: [{ t: 'The foot’s force is much bigger.', why: 'The forces are equal. The ball accelerates more because it has less mass.' }, { t: 'The ball’s force is bigger.', why: 'Action–reaction forces are equal.' }, { t: 'There is no force on the foot.', why: 'The ball always pushes back on the foot.' }] },
+    { u: 'wav', k: '8.8A', q: 'The distance from one crest to the next crest is the…', c: 'wavelength', why: 'Wavelength is measured from crest to crest or trough to trough.',
+      w: [{ t: 'amplitude', why: 'Amplitude is from the resting point up to a crest.' }, { t: 'frequency', why: 'Frequency is a count of waves per second, not a distance.' }, { t: 'trough', why: 'A trough is the lowest point of a wave.' }] },
+    { u: 'wav', k: '8.8A', q: 'As the frequency of an electromagnetic wave increases, its wavelength…', c: 'decreases', why: 'At the same speed, more waves per second means each wave is shorter.',
+      w: [{ t: 'increases', why: 'Frequency and wavelength change in opposite directions.' }, { t: 'stays the same', why: 'Wavelength changes when frequency changes.' }, { t: 'doubles every time', why: 'They change in opposite directions.' }] },
+    { u: 'wav', k: '8.8A', q: 'A student shakes a rope harder so the waves get taller, at the same speed as before. What increased?', c: 'Amplitude and energy', why: 'Taller waves have a larger amplitude, which means more energy.',
+      w: [{ t: 'Frequency', why: 'The student shakes at the same rate, so the frequency is the same.' }, { t: 'Wavelength', why: 'Frequency and speed did not change, so wavelength did not.' }, { t: 'Nothing changed', why: 'The waves are taller, so amplitude increased.' }] },
+    { u: 'wav', k: '8.8A', q: 'Which electromagnetic wave carries the most energy?', c: 'Gamma rays', why: 'Gamma rays have the highest frequency and shortest wavelength.',
+      w: [{ t: 'Radio waves', why: 'Radio waves have the least energy.' }, { t: 'Infrared', why: 'Infrared has less energy than visible light.' }, { t: 'Visible light', why: 'Ultraviolet, X-rays and gamma rays all carry more energy.' }] },
+    { u: 'wav', k: '8.8A', q: 'Which list is in order from longest to shortest wavelength?', c: 'Radio, infrared, visible light, ultraviolet, X-rays', why: 'Radio waves are longest, then the wavelength shrinks toward X-rays and gamma rays.',
+      w: [{ t: 'X-rays, ultraviolet, visible light, infrared, radio', why: 'This is backward, shortest to longest.' }, { t: 'Radio, ultraviolet, visible light, infrared, X-rays', why: 'Infrared and ultraviolet are swapped.' }, { t: 'Infrared, radio, X-rays, visible light, ultraviolet', why: 'This order is mixed up.' }] },
+    { u: 'wav', k: '8.8B', q: 'Which electromagnetic wave is used to kill germs on hospital tools and in water?', c: 'Ultraviolet', why: 'UV light has enough energy to damage the DNA of germs.',
+      w: [{ t: 'Radio waves', why: 'Radio waves have too little energy to harm germs.' }, { t: 'Microwaves', why: 'Microwaves are used for heating food and sending signals.' }, { t: 'Infrared', why: 'Infrared is felt as heat and is not used to sterilize this way.' }] },
+    { u: 'wav', k: '8.8B', q: 'How do fiber optic cables carry internet data?', c: 'Pulses of light bounce along inside thin glass fibers.', why: 'Fiber optics use visible or infrared light reflecting inside the glass.',
+      w: [{ t: 'Sound waves travel through the glass.', why: 'Fiber optics use light, an EM wave, not sound.' }, { t: 'X-rays are shot through the glass.', why: 'X-rays are not used for fiber optics.' }, { t: 'Electric current flows through the glass.', why: 'Glass does not carry current like a copper wire.' }] },
+    { u: 'wav', k: '8.8B', q: 'Why do bones show up white on an X-ray image?', c: 'Bones absorb more X-rays than soft tissue does.', why: 'X-rays pass through soft tissue but are blocked by dense bone, leaving a shadow on the detector.',
+      w: [{ t: 'Bones give off their own light.', why: 'Bones do not glow. They block X-rays.' }, { t: 'Soft tissue absorbs all the X-rays.', why: 'It is the other way around.' }, { t: 'X-rays can travel only through bone.', why: 'X-rays pass through soft tissue easily.' }] },
+    { u: 'wav', k: '8.8B', q: 'Which waves does radiation therapy use to destroy cancer cells?', c: 'High-energy X-rays or gamma rays', why: 'Only high-energy waves can damage cancer cells this way.',
+      w: [{ t: 'Radio waves', why: 'Radio waves carry far too little energy.' }, { t: 'Infrared waves', why: 'Infrared mostly warms things.' }, { t: 'Visible light', why: 'Visible light does not have enough energy and does not reach deep tumors.' }] },
+    { u: 'wav', k: '8.8B', q: 'Your phone connects to Wi-Fi without wires. Which waves carry the signal?', c: 'Radio waves and microwaves', why: 'Wireless technologies use low-energy radio waves and microwaves.',
+      w: [{ t: 'Gamma rays', why: 'Gamma rays are high energy and harmful.' }, { t: 'Ultraviolet', why: 'UV can harm skin and is not used for Wi-Fi.' }, { t: 'Sound waves', why: 'Sound is not an EM wave and cannot carry Wi-Fi.' }] },
+    { u: 'spc', k: '8.9A', q: 'What will our Sun most likely become at the end of its life?', c: 'A white dwarf', why: 'Average-mass stars become red giants, shed a planetary nebula, then become white dwarfs.',
+      w: [{ t: 'A black hole', why: 'Only very massive stars become black holes.' }, { t: 'A neutron star', why: 'Neutron stars come from massive stars after a supernova.' }, { t: 'A supernova', why: 'The Sun does not have enough mass to explode as a supernova.' }] },
+    { u: 'spc', k: '8.9A', q: 'After a supernova, a very massive star may become…', c: 'a neutron star or a black hole', why: 'The collapsed core of a massive star becomes a neutron star or, if it is massive enough, a black hole.',
+      w: [{ t: 'a white dwarf', why: 'White dwarfs come from average stars like the Sun.' }, { t: 'a new main-sequence star', why: 'A star does not return to the main sequence.' }, { t: 'a protostar', why: 'Protostars are at the beginning of a star’s life.' }] },
+    { u: 'spc', k: '8.9A', q: 'Where do all stars begin their lives?', c: 'In a nebula', why: 'Stars form when gravity pulls together gas and dust in a nebula.',
+      w: [{ t: 'In a black hole', why: 'Black holes are an end stage for massive stars.' }, { t: 'In a white dwarf', why: 'White dwarfs are an end stage.' }, { t: 'In a supernova', why: 'A supernova ends a massive star’s life.' }] },
+    { u: 'spc', k: '8.9A', q: 'What does the x-axis of the H-R diagram show?', c: 'Surface temperature, hottest on the left', why: 'Temperature decreases from left (blue, hot) to right (red, cool).',
+      w: [{ t: 'Distance from Earth', why: 'Distance is not plotted on the H-R diagram.' }, { t: 'Age of the star', why: 'Age is not an axis.' }, { t: 'Luminosity', why: 'Luminosity is on the y-axis.' }] },
+    { u: 'spc', k: '8.9A', q: 'Which star color is the hottest?', c: 'Blue', why: 'Blue stars are the hottest; red stars are the coolest.',
+      w: [{ t: 'Red', why: 'Red stars are the coolest.' }, { t: 'Orange', why: 'Orange stars are cooler than yellow stars.' }, { t: 'Yellow', why: 'Yellow stars like the Sun are medium temperature.' }] },
+    { u: 'spc', k: '8.9C', q: 'Which is evidence for the Big Bang theory?', c: 'Cosmic microwave background radiation', why: 'The CMB is leftover energy from the hot early universe, found in every direction.',
+      w: [{ t: 'Ocean tides', why: 'Tides are caused by the Moon’s gravity.' }, { t: 'Earth’s magnetic field', why: 'That comes from Earth’s core.' }, { t: 'Phases of the Moon', why: 'Moon phases come from the Moon’s orbit.' }] },
+  ];
+
+  /* ---------- test-style figures ---------- */
+  function atom(x, y, kind, r) { var f = { o: '#f26b1d', g: 'var(--gray-dark)', b: '#4a8fe0', y: '#f4b400' }[kind]; return '<circle cx="' + x + '" cy="' + y + '" r="' + (r || 9) + '" fill="' + f + '" stroke="var(--ink)" stroke-width="1.5"/>'; }
+  function partSet(type, x) {
+    var o = '';
+    if (type === 'element') [[22, 25], [52, 32], [80, 24], [28, 70], [58, 76], [84, 64]].forEach(function (p) { o += atom(x + p[0], p[1], 'o', 10); });
+    if (type === 'compound') [[20, 28], [62, 38], [22, 76], [64, 82]].forEach(function (p) { o += atom(x + p[0], p[1], 'o', 10) + atom(x + p[0] + 17, p[1], 'g', 7); });
+    if (type === 'homo') [[18, 20], [50, 22], [84, 20], [32, 50], [66, 50], [18, 82], [50, 82], [84, 80]].forEach(function (p, i) { o += atom(x + p[0], p[1], i % 2 ? 'g' : 'o', i % 2 ? 6 : 9); });
+    if (type === 'hetero') { [[18, 20], [36, 28], [22, 44], [40, 50]].forEach(function (p) { o += atom(x + p[0], p[1], 'o', 9); }); [[70, 66], [86, 76], [72, 88], [90, 56]].forEach(function (p) { o += atom(x + p[0], p[1], 'g', 6); }); }
+    return o;
+  }
+  FIG.models4 = function () {
+    var order = ['compound', 'hetero', 'element', 'homo'], o = '<svg viewBox="0 0 440 130" role="img" aria-label="Four particle models. Model 1: pairs of two different atoms bonded together. Model 2: two kinds of particles in separate clumps. Model 3: only one kind of atom. Model 4: two kinds of particles evenly spread out.">';
+    order.forEach(function (ty, i) { o += '<rect class="obj" x="' + (i * 110 + 4) + '" y="4" width="102" height="100" rx="8" style="fill:var(--surface)"/>' + partSet(ty, i * 110 + 4) + t(i * 110 + 55, 122, 'Model ' + (i + 1)); });
+    return o + '</svg>';
+  };
+  FIG.massModels = function () {
+    var o = '<svg viewBox="0 0 440 250" role="img" aria-label="Four before-and-after particle models of a reaction. Model A: 2 orange and 2 gray atoms become 2 orange-gray pairs. Model B: 2 orange and 2 gray atoms become 1 pair. Model C: 2 orange and 2 gray atoms become 3 pairs. Model D: 2 orange and 2 gray atoms become 2 blue-yellow pairs.">';
+    function panel(x, y, label, after) {
+      var s = '<rect class="obj" x="' + x + '" y="' + y + '" width="210" height="110" rx="8" style="fill:var(--surface)"/>' + t(x + 14, y + 18, label, 'start') + t(x + 50, y + 100, 'before', 'middle', 'cap') + t(x + 160, y + 100, 'after', 'middle', 'cap');
+      s += atom(x + 30, y + 40, 'o') + atom(x + 60, y + 50, 'o') + atom(x + 35, y + 72, 'g', 7) + atom(x + 68, y + 76, 'g', 7) + arrow(x + 90, y + 58, x + 118, y + 58, 'n');
+      return s + after(x, y);
+    }
+    function pair(x, y, a, b) { return atom(x, y, a) + atom(x + 16, y, b, 7); }
+    o += panel(4, 4, 'Model A', function (x, y) { return pair(x + 135, y + 40, 'o', 'g') + pair(x + 150, y + 72, 'o', 'g'); });
+    o += panel(226, 4, 'Model B', function (x, y) { return pair(x + 145, y + 56, 'o', 'g'); });
+    o += panel(4, 128, 'Model C', function (x, y) { return pair(x + 132, y + 34, 'o', 'g') + pair(x + 160, y + 58, 'o', 'g') + pair(x + 132, y + 80, 'o', 'g'); });
+    o += panel(226, 128, 'Model D', function (x, y) { return pair(x + 135, y + 40, 'b', 'y') + pair(x + 150, y + 72, 'b', 'y'); });
+    return o + '</svg>';
+  };
+  FIG.waveXY = function () {
+    return '<svg viewBox="0 0 400 200" role="img" aria-label="Two light waves drawn to the same scale. Wave X has a small amplitude and a short wavelength. Wave Y has a large amplitude and a long wavelength.">' +
+      t(6, 16, 'Wave X', 'start') + '<line class="rest" x1="6" y1="56" x2="394" y2="56"/>' + wave(40, 56, 12, 40, 8) +
+      t(6, 112, 'Wave Y', 'start') + '<line class="rest" x1="6" y1="156" x2="394" y2="156"/>' + wave(40, 156, 32, 110, 3) + '</svg>';
+  };
+  FIG.hr2 = function () {
+    var o = '<svg viewBox="0 0 460 310" role="img" aria-label="H-R diagram with numbers. X-axis: surface temperature from 30,000 K on the left to 3,000 K on the right, spectral classes O B A F G K M. Y-axis: luminosity compared with the Sun, from 1 ten-thousandth to 1 million. Supergiants are across the top at 10,000 to 1,000,000 times the Sun. Giants are on the right at about 3,000 to 5,000 K and 10 to 1,000 times the Sun. The main sequence runs diagonally. The Sun is at about 6,000 K and 1. White dwarfs are bottom left, hot and dim.">' +
+      '<rect x="70" y="14" width="370" height="240" fill="var(--obj)" opacity=".45"/>';
+    ['10⁶', '10⁴', '10²', '1', '10⁻²', '10⁻⁴'].forEach(function (l, i) { var y = 20 + i * 46; o += '<line x1="66" y1="' + y + '" x2="440" y2="' + y + '" stroke="var(--line)"/>' + t(62, y + 4, l, 'end'); });
+    [['30,000', 82], ['10,000', 170], ['6,000', 270], ['3,000', 420]].forEach(function (p) { o += t(p[1], 270, p[0]); });
+    'OBAFGKM'.split('').forEach(function (c, i) { o += t(85 + i * 56, 12, c, 'middle', 'cap'); });
+    o += '<ellipse cx="300" cy="36" rx="135" ry="17" fill="#e8562a" fill-opacity=".35" stroke="var(--ink)"/>' + t(300, 40, 'Supergiants') +
+      '<ellipse cx="375" cy="110" rx="58" ry="24" fill="#f08a24" fill-opacity=".4" stroke="var(--ink)"/>' + t(375, 114, 'Giants') +
+      '<path d="M82 40 Q250 150 430 235" stroke="#f4b400" stroke-width="22" stroke-opacity=".45" fill="none" stroke-linecap="round"/>' + t(150, 100, 'Main sequence', 'start').replace('<text', '<text transform="rotate(28 150 100)"') +
+      atom(270, 158, 'y', 8) + t(284, 162, 'Sun', 'start') +
+      '<ellipse cx="130" cy="228" rx="55" ry="16" fill="#dfe8ff" fill-opacity=".8" stroke="var(--ink)"/>' + t(130, 232, 'White dwarfs') +
+      t(255, 290, 'Surface temperature (K)') + '<text class="lbl" x="16" y="135" text-anchor="middle" transform="rotate(-90 16 135)">Luminosity (Sun = 1)</text></svg>';
+    return o;
+  };
+  var WL_TABLE = '<table><thead><tr><th>Wave</th><th>Approximate wavelength (m)</th></tr></thead><tbody>' +
+    '<tr><td>Radio waves</td><td>longer than 1</td></tr><tr><td>Microwaves</td><td>10<sup>−3</sup> to 1</td></tr><tr><td>Infrared</td><td>7 × 10<sup>−7</sup> to 10<sup>−3</sup></td></tr>' +
+    '<tr><td>Visible light</td><td>4 × 10<sup>−7</sup> to 7 × 10<sup>−7</sup></td></tr><tr><td>Ultraviolet</td><td>10<sup>−8</sup> to 4 × 10<sup>−7</sup></td></tr><tr><td>X-rays</td><td>10<sup>−11</sup> to 10<sup>−8</sup></td></tr><tr><td>Gamma rays</td><td>shorter than 10<sup>−11</sup></td></tr></tbody></table>';
+  function dp(label, opts, ans, why) { return { label: label, opts: opts, ans: ans, why: why }; }
+
+  /* ---------- test-style questions (drop-down, select two, part A/B, grid, type-in, written) ---------- */
+  var EXTRA = [
+    { u: "spc", k: "8.9C", type: "dds", q: "Scientists observe that distant galaxies are moving away from Earth in every direction. Complete each sentence by choosing from the drop-down menus.",
+      parts: [dp("These observations support the…", ["Big Bang theory", "theory of plate tectonics", "cell theory", "nebular theory"], "Big Bang theory", "Galaxies moving apart in every direction is evidence for the Big Bang theory."),
+              dp("This theory is based on evidence that the universe is…", ["expanding", "shrinking", "not changing", "only 6,000 years old"], "expanding", "If galaxies are moving apart, the space between them is growing. The universe is expanding.")],
+      c: "Big Bang theory; the universe is expanding", why: "Redshifted light from galaxies shows they are moving apart, so the universe is expanding, as the Big Bang theory predicts." },
+    { u: "spc", k: "8.9C", type: "write", q: "Based on your research, what are TWO lines of evidence that support the Big Bang theory as an explanation of the origin of the universe?",
+      sample: "1. Redshift: light from distant galaxies is stretched toward the red end of the spectrum, which shows the galaxies are moving away from us and the universe is expanding. 2. Cosmic microwave background radiation: faint leftover energy from the early, hot universe is detected in every direction in space. (A third possible answer: the large amounts of hydrogen and helium in the universe match what the Big Bang predicts.)",
+      rubric: "2 points: two correct lines of evidence, each explained. 1 point: one correct line of evidence. 0 points: no correct evidence.",
+      c: "Redshift of galaxies (expanding universe) and cosmic microwave background radiation", why: "Either of these, or the amount of hydrogen and helium in the universe, counts as evidence for the Big Bang." },
+    { u: "spc", k: "8.9B", q: "A student is writing facts about our Sun for a science report. Which fact should the student include?",
+      c: "The Sun is located on one of the spiral arms of the Milky Way galaxy.", why: "Our solar system is in one of the spiral arms, about two-thirds of the way out from the center of the Milky Way.",
+      w: [{ t: "The Sun is one of the largest stars in the universe.", why: "The Sun is a medium-sized star. Giants and supergiants are much bigger." }, { t: "The Sun is at the center of the Milky Way galaxy.", why: "The Sun is far from the center, out in a spiral arm." }, { t: "The Sun is farther from Earth than other stars are.", why: "The Sun is the closest star to Earth." }] },
+    { u: "spc", k: "8.9A", art: "hr", q: "The H-R diagram shows different groups of stars. Which order best represents the life cycle of the Sun after it forms?",
+      c: "Main sequence → red giant → white dwarf", why: "The Sun spends most of its life on the main sequence, swells into a red giant, then its leftover core becomes a white dwarf.",
+      w: [{ t: "Main sequence → white dwarf → red giant", why: "The white dwarf is the last stage, not the middle." }, { t: "White dwarf → red giant → main sequence", why: "This order is backward." }, { t: "Red giant → main sequence → supernova", why: "The Sun starts on the main sequence, and it is not massive enough to become a supernova." }] },
+    { u: "spc", k: "8.9A", q: "As part of its life cycle, a main-sequence star may become a red giant or a red supergiant. Which factor determines the life cycle of a star?",
+      c: "The star’s initial mass", why: "Mass decides how hot a star burns, how long it lives and whether it ends as a white dwarf or as a supernova.",
+      w: [{ t: "The star’s location in its galaxy", why: "Where a star sits in a galaxy does not change its life cycle." }, { t: "The number of planets orbiting the star", why: "Planets have almost no effect on how a star ages." }, { t: "The number of nearby stars that are the same age", why: "Neighboring stars do not decide a star’s life cycle." }] },
+    { u: "spc", k: "8.9A", art: "hr2", q: "Use the H-R diagram. Which type of star could have a surface temperature of about 3,500 K and be about 100 times brighter than the Sun?",
+      c: "Giant", why: "At 3,500 K the star is on the cool (right) side. 100 times the Sun’s luminosity is 10², which falls in the giants region.",
+      w: [{ t: "Main-sequence star", why: "A main-sequence star at 3,500 K would be much dimmer than the Sun." }, { t: "Supergiant", why: "Supergiants are 10,000 to 1,000,000 times brighter than the Sun." }, { t: "White dwarf", why: "White dwarfs are hot and dim, in the lower left." }] },
+    { u: "spc", k: "8.9A", type: "dds", art: "hr2", q: "The table lists the luminosity and temperature of four stars. Use the H-R diagram to classify each star.",
+      table: "<table><thead><tr><th></th><th>Star P</th><th>Star Q</th><th>Star R</th><th>Star S</th></tr></thead><tbody><tr><td>Luminosity (Sun = 1)</td><td>10<sup>4</sup></td><td>10<sup>2</sup></td><td>1</td><td>10<sup>−3</sup></td></tr><tr><td>Temperature</td><td>3,500 K</td><td>4,500 K</td><td>6,000 K</td><td>20,000 K</td></tr></tbody></table>",
+      parts: [dp("Star P is a…", ["supergiant", "giant", "main-sequence star", "white dwarf"], "supergiant", "Cool (3,500 K) but 10,000 times brighter than the Sun: supergiant."),
+              dp("Star Q is a…", ["supergiant", "giant", "main-sequence star", "white dwarf"], "giant", "Cool (4,500 K) and 100 times brighter than the Sun: giant."),
+              dp("Star R is a…", ["supergiant", "giant", "main-sequence star", "white dwarf"], "main-sequence star", "6,000 K and the same brightness as the Sun: main sequence, like the Sun."),
+              dp("Star S is a…", ["supergiant", "giant", "main-sequence star", "white dwarf"], "white dwarf", "Very hot (20,000 K) but very dim: white dwarf.")],
+      c: "P supergiant, Q giant, R main sequence, S white dwarf", why: "Find each star’s temperature on the x-axis and luminosity on the y-axis, then read the region." },
+    { u: "spc", k: "8.9A", q: "Betelgeuse is a red star that is very cool but tens of thousands of times brighter than the Sun. How is it classified on the H-R diagram?",
+      c: "Supergiant", why: "Cool and extremely bright puts a star at the top right: supergiant.",
+      w: [{ t: "White dwarf", why: "White dwarfs are hot and dim." }, { t: "Main-sequence star like the Sun", why: "A cool main-sequence star would be dim, not extremely bright." }, { t: "Protostar", why: "A protostar is a star still forming, not a group on the H-R diagram." }] },
+    { u: "wav", k: "8.8B", q: "Which type of electromagnetic wave carries signals from a radio station’s tower to a car radio and from a cell tower to a phone?",
+      c: "Radio waves", why: "Radio waves have long wavelengths and low energy, which makes them safe and useful for broadcasting and wireless communication.",
+      w: [{ t: "X-rays", why: "X-rays are high-energy and used for medical images, not communication." }, { t: "Infrared waves", why: "Infrared is used for remotes and heat, but only over short distances." }, { t: "Ultraviolet rays", why: "UV can damage cells and is used for sterilizing." }] },
+    { u: "wav", k: "8.8A", art: "waveXY", q: "A student draws two light waves to the same scale. Which statement BEST identifies the wave that represents a bright, low-frequency light?",
+      c: "Wave Y, because it has the greater amplitude and the longer wavelength", why: "Greater amplitude means brighter light. A longer wavelength means a lower frequency.",
+      w: [{ t: "Wave X, because it has the smaller amplitude and the longer wavelength", why: "Wave X has the smaller amplitude, which means dimmer light, and it actually has the shorter wavelength." }, { t: "Wave X, because it has the smaller amplitude and the shorter wavelength", why: "Smaller amplitude is dimmer, and a shorter wavelength is a higher frequency. That is dim, high-frequency light." }, { t: "Wave Y, because it has the greater amplitude and the shorter wavelength", why: "Wave Y has the longer wavelength, not the shorter one." }] },
+    { u: "wav", k: "8.8A", art: "waveXY", q: "Look at the same two waves. Which wave represents a dim, high-frequency light, and why?",
+      c: "Wave X, because it has the smaller amplitude and the shorter wavelength", why: "Smaller amplitude means dimmer light. Shorter wavelength means higher frequency.",
+      w: [{ t: "Wave Y, because it has the greater amplitude and the longer wavelength", why: "That describes bright, low-frequency light." }, { t: "Wave X, because it has the greater amplitude", why: "Wave X has the smaller amplitude." }, { t: "Wave Y, because it has the shorter wavelength", why: "Wave Y has the longer wavelength." }] },
+    { u: "wav", k: "8.8A", type: "ab", q: "Two students shake jump ropes tied to a wall. One student makes tall waves that slap the wall hard. The other makes small, gentle waves at the same rate.",
+      a: { q: "Part A: Which statement correctly compares the waves?", c: "The taller waves have a greater amplitude.", why: "Amplitude is the height of the wave from its resting point.", w: [{ t: "Both sets of waves have the same amplitude.", why: "The waves are different heights, so the amplitudes are different." }, { t: "The smaller waves have a greater amplitude.", why: "Smaller waves have a smaller amplitude." }, { t: "Amplitude decreases as a wave gets taller.", why: "Taller waves have more amplitude, not less." }] },
+      b: { q: "Part B: Which statement supports the answer to Part A?", c: "Waves with greater amplitudes transfer more energy when other wave conditions stay the same.", why: "That is why the tall waves hit the wall harder.", w: [{ t: "Waves increase their frequency as they get closer to the wall.", why: "Both students shake at the same rate, so frequency is not the difference." }, { t: "Larger waves lose all their energy before reaching the wall.", why: "The tall waves hit hard, so they still carry a lot of energy." }, { t: "Amplitude changes both the speed and the frequency of a wave.", why: "Amplitude does not set frequency. The waves differ in height." }] },
+      c: "Part A: taller waves have greater amplitude. Part B: greater amplitude transfers more energy.", why: "Taller waves have a greater amplitude and carry more energy." },
+    { u: "wav", k: "8.8A", type: "multi", pick: 2, q: "Students want to know how the characteristics of light waves affect energy, brightness and color. Which statements are correct? Select TWO correct answers.",
+      opts: [{ t: "Higher-frequency waves carry more energy than lower-frequency waves of the same amplitude.", ok: true, why: "Energy increases with frequency across the EM spectrum." },
+             { t: "Amplitude determines the brightness of light but not its color.", ok: true, why: "Bigger amplitude means brighter light. Color depends on wavelength and frequency." },
+             { t: "Amplitude determines the color of light that people see.", ok: false, why: "Color depends on wavelength and frequency, not amplitude." },
+             { t: "Light waves need a medium like air or water to travel through space.", ok: false, why: "Light is an electromagnetic wave and can travel through empty space." },
+             { t: "Higher-amplitude waves have shorter wavelengths than lower-amplitude waves.", ok: false, why: "Amplitude and wavelength are separate characteristics." }],
+      c: "Higher frequency carries more energy; amplitude sets brightness, not color", why: "Frequency and wavelength set color and energy per wave. Amplitude sets brightness." },
+    { u: "wav", k: "8.8A", table: WL_TABLE, q: "Astronomers use telescopes that detect different parts of the electromagnetic spectrum. If a telescope detects waves with a wavelength of about 10⁻² m, what type of wave is it detecting?",
+      c: "Microwaves", why: "10⁻² m (1 cm) is between 10⁻³ m and 1 m, the microwave range.",
+      w: [{ t: "Gamma rays", why: "Gamma rays are shorter than 10⁻¹¹ m." }, { t: "Ultraviolet", why: "Ultraviolet waves are only 10⁻⁸ to 4 × 10⁻⁷ m long." }, { t: "Radio waves", why: "Radio waves are longer than 1 m." }] },
+    { u: "wav", k: "8.8A", table: WL_TABLE, q: "A space telescope detects waves with a wavelength of about 10⁻¹⁰ m coming from very hot gas around a black hole. What type of wave is it detecting?",
+      c: "X-rays", why: "10⁻¹⁰ m is between 10⁻¹¹ m and 10⁻⁸ m, the X-ray range.",
+      w: [{ t: "Infrared", why: "Infrared waves are much longer, 7 × 10⁻⁷ to 10⁻³ m." }, { t: "Visible light", why: "Visible light is 4 × 10⁻⁷ to 7 × 10⁻⁷ m." }, { t: "Microwaves", why: "Microwaves are 10⁻³ to 1 m long." }] },
+    { u: "frc", k: "8.7A", q: "Four delivery trucks are entering a highway. Their masses and net forces are recorded in the table. Which truck will have the greatest acceleration?",
+      table: "<table><thead><tr><th>Truck</th><th>Mass (kg)</th><th>Net force (N)</th></tr></thead><tbody><tr><td>1</td><td>4,000</td><td>8,000</td></tr><tr><td>2</td><td>5,000</td><td>9,000</td></tr><tr><td>3</td><td>3,000</td><td>7,500</td></tr><tr><td>4</td><td>6,000</td><td>9,000</td></tr></tbody></table>",
+      c: "Truck 3, because it has the smallest mass and a = 7,500 ÷ 3,000 = 2.5 m/s²", why: "a = F ÷ m. Truck 1: 2.0, Truck 2: 1.8, Truck 3: 2.5, Truck 4: 1.5 m/s². Truck 3 is greatest.",
+      w: [{ t: "Truck 1, because its force is double its mass", why: "Truck 1’s acceleration is 8,000 ÷ 4,000 = 2.0 m/s², less than Truck 3." }, { t: "Truck 2, because it has a large force and a large mass", why: "Truck 2’s acceleration is 9,000 ÷ 5,000 = 1.8 m/s²." }, { t: "Truck 4, because it has the greatest force", why: "Truck 4 also has the greatest mass: 9,000 ÷ 6,000 = 1.5 m/s²." }] },
+    { u: "frc", k: "8.7B", q: "Two vehicles with different masses are both traveling 100 km/h. A traffic light turns red, and both drivers brake at the same time with the same amount of force. Which statement best describes what happens?",
+      c: "The vehicle with the larger mass takes longer to stop.", why: "More mass means more inertia. With the same force, a = F ÷ m is smaller, so it slows down more slowly.",
+      w: [{ t: "The vehicle with the smaller mass takes longer to stop.", why: "The smaller mass slows faster with the same force." }, { t: "The vehicle with the smaller mass has more inertia.", why: "More mass means more inertia, so the larger vehicle has more." }, { t: "The vehicle with the larger mass needs less force to stop.", why: "A larger mass needs more force to stop in the same time." }] },
+    { u: "frc", k: "8.7B", q: "A pizza delivery driver has hot drinks sitting on the passenger seat. Which of Newton’s laws best explains why the driver should be extra careful when making turns and stops?",
+      c: "The law of inertia", why: "The drinks keep moving in a straight line at the same speed when the car turns or stops, so they can tip or slide.",
+      w: [{ t: "The law of action and reaction", why: "Action–reaction pairs do not explain why loose objects keep moving." }, { t: "The law of force and acceleration", why: "F = m × a is about how much acceleration a force causes, not why objects resist changes in motion." }, { t: "The law of conservation of mass", why: "Conservation of mass is about chemical reactions." }] },
+    { u: "frc", k: "8.7B", q: "Which force opposes the sliding motion between two surfaces that are touching?",
+      c: "Friction", why: "Friction acts between touching surfaces and works against sliding.",
+      w: [{ t: "The normal force", why: "The normal force pushes straight out from a surface and supports objects." }, { t: "Weight", why: "Weight is the pull of gravity on an object." }, { t: "Gravity", why: "Gravity pulls objects toward Earth; it does not oppose sliding." }] },
+    { u: "frc", k: "8.7A", type: "matrix", q: "A student analyzes different conditions to see how force and mass affect an object’s acceleration (Newton’s second law). Which result BEST matches each condition? Select ONE answer in each row.",
+      cols: ["Acceleration increases", "Acceleration decreases", "No change in acceleration"],
+      rows: [{ label: "Net force increases; mass stays the same", ans: 0, why: "More force on the same mass gives more acceleration." },
+             { label: "Net force and mass both double", ans: 2, why: "a = F ÷ m. Doubling both gives the same ratio, so no change." },
+             { label: "Net force stays the same; mass increases", ans: 1, why: "The same force on more mass gives less acceleration." },
+             { label: "Net force decreases; mass stays the same", ans: 1, why: "Less force on the same mass gives less acceleration." }],
+      c: "Increases, no change, decreases, decreases", why: "Acceleration goes up with force and down with mass." },
+    { u: "frc", k: "8.7A", type: "num", unit: "N", ans: 30, tol: 0.5, q: "Students push a cart with different net forces. The mass of the cart stays the same. Based on the data, what force is needed for an acceleration of 0.75 m/s²?",
+      table: "<table><thead><tr><th>Force (N)</th><th>Acceleration (m/s²)</th></tr></thead><tbody><tr><td>8</td><td>0.20</td></tr><tr><td>12</td><td>0.30</td></tr><tr><td>16</td><td>0.40</td></tr><tr><td>20</td><td>0.50</td></tr><tr><td>?</td><td>0.75</td></tr></tbody></table>",
+      c: "30 N", why: "Mass = F ÷ a = 8 ÷ 0.20 = 40 kg. Then F = m × a = 40 × 0.75 = 30 N." },
+    { u: "frc", k: "8.7A", type: "num", unit: "m/s²", ans: 200, tol: 1, q: "It takes a net force of 5 N to start a 0.025 kg toy car moving. What is the acceleration of the toy car as it begins to move?",
+      c: "200 m/s²", why: "a = F ÷ m = 5 ÷ 0.025 = 200 m/s²." },
+    { u: "frc", k: "8.7A", q: "A 3,000 kg truck and a 1,000 kg car are racing. The same net force is applied to each. Which statement best describes their accelerations?",
+      c: "The car accelerates three times as fast.", why: "a = F ÷ m. The car has one-third the mass, so with the same force it gets three times the acceleration.",
+      w: [{ t: "The truck accelerates three times as fast.", why: "More mass means less acceleration, so the truck is slower." }, { t: "The car accelerates twice as fast.", why: "3,000 ÷ 1,000 = 3, so it is three times, not two." }, { t: "Both accelerate the same.", why: "Equal force on different masses gives different accelerations." }] },
+    { u: "mat", k: "8.6E", type: "dds", q: "A student checks whether this equation is balanced by counting the carbon, hydrogen and oxygen atoms on each side: CH₄ + 2O₂ → CO₂ + 2H₂O. Choose the correct answer in each box.",
+      parts: [dp("The number of oxygen atoms in the reactants is…", ["2", "3", "4", "6"], "4", "2O₂ means 2 × 2 = 4 oxygen atoms."),
+              dp("The total number of atoms before the reaction is ___ the number after.", ["equal to", "greater than", "less than"], "equal to", "Before: 1 C, 4 H, 4 O = 9. After: 1 C, 4 H, 4 O = 9."),
+              dp("This equation ___ the law of conservation of mass.", ["does demonstrate", "does not demonstrate"], "does demonstrate", "The same atoms appear on both sides, just rearranged.")],
+      c: "4; equal to; does demonstrate", why: "Each side has 1 carbon, 4 hydrogen and 4 oxygen atoms, so mass is conserved." },
+    { u: "mat", k: "8.6E", q: "A student puts baking soda in a balloon and vinegar in a flask, then stretches the balloon over the flask and tips the baking soda in. The mixture foams and the balloon inflates. The total mass is 150.2 g before and 150.2 g after. What should the student conclude?",
+      c: "Mass was conserved in a closed system because the gas could not escape the balloon.", why: "The balloon trapped the carbon dioxide, so every atom stayed on the balance.",
+      w: [{ t: "Only a physical change happened.", why: "Foaming and a new gas show a chemical reaction happened." }, { t: "Baking soda and vinegar were the products of the reaction.", why: "They are the reactants, the starting substances." }, { t: "The gas produced was oxygen.", why: "Baking soda and vinegar produce carbon dioxide." }] },
+    { u: "mat", k: "8.6E", q: "How can a student show that a chemical reaction follows the law of conservation of mass?",
+      c: "Compare the mass of the reactants and the products to see whether it is the same before and after.", why: "The law is about mass, so measuring mass before and after (in a closed system) is the test.",
+      w: [{ t: "Check whether the same molecules are present before and after.", why: "A reaction makes new molecules, so they will be different." }, { t: "Check whether the same number of molecules is present before and after.", why: "The number of molecules can change. The number of atoms and the mass stay the same." }, { t: "Check whether the products look the same as the reactants.", why: "Products usually look different. Appearance does not test mass." }] },
+    { u: "mat", k: "8.6E", art: "massModels", q: "Which model best demonstrates the law of conservation of mass?",
+      c: "Model A", why: "Model A starts with 2 orange and 2 gray atoms and ends with the same 4 atoms, just rearranged into pairs.",
+      w: [{ t: "Model B", why: "Model B ends with only 2 atoms. Atoms were lost." }, { t: "Model C", why: "Model C ends with 6 atoms. Atoms were added." }, { t: "Model D", why: "Model D ends with different kinds of atoms. Atoms cannot change into other elements in a chemical reaction." }] },
+    { u: "mat", k: "8.6E", q: "Calcium carbonate breaks down when heated: CaCO₃ → CaO + CO₂. A student heats 50.0 g of CaCO₃ in an open dish and measures 28.0 g of CaO afterward. What was the mass of the CO₂ gas that escaped?",
+      c: "22.0 g", why: "Mass is conserved: 50.0 g − 28.0 g = 22.0 g of CO₂.",
+      w: [{ t: "78.0 g", why: "That adds the masses. The products together must equal 50.0 g." }, { t: "1.79 g", why: "That divides the masses. Subtract instead." }, { t: "50.0 g", why: "That is the starting mass of all the CaCO₃, not just the gas." }] },
+    { u: "mat", k: "8.6D", type: "ab", q: "A student tests a clear solution and measures a pH of 2.",
+      a: { q: "Part A: Which observation is most consistent with the student’s data?", c: "The solution turns blue litmus paper red and may react with certain metals.", why: "pH 2 is a strong acid. Acids turn blue litmus red and can react with some metals.", w: [{ t: "The solution tastes bitter and feels slippery.", why: "Bitter and slippery describe bases." }, { t: "The solution turns red litmus paper blue.", why: "That is what bases do." }, { t: "The solution does not change red or blue litmus paper.", why: "That describes a neutral solution like water, pH 7." }] },
+      b: { q: "Part B: Which statement BEST supports the conclusion in Part A?", c: "Acidic solutions have pH values below 7 and may react with certain metals.", why: "pH 2 is below 7, so the solution is an acid.", w: [{ t: "Bases have pH values close to 7 and do not react with metals.", why: "This is about bases and does not describe a pH 2 solution." }, { t: "Substances with a pH near 2 are slippery and safe to touch.", why: "Strong acids are not slippery and can burn skin." }, { t: "Substances with a high pH are always more dangerous than those with a low pH.", why: "Both strong acids and strong bases can be dangerous." }] },
+      c: "Part A: turns blue litmus red, may react with metals. Part B: acids have pH below 7.", why: "A pH of 2 means the solution is an acid." },
+    { u: "mat", k: "8.6D", type: "multi", pick: 2, q: "A student tests a household cleaner and finds that it is a base. Which observations provide evidence that it is a base? Select TWO correct answers.",
+      opts: [{ t: "The substance feels slippery.", ok: true, why: "Bases feel slippery." }, { t: "The substance has a pH greater than water.", ok: true, why: "Water is 7. Bases have a pH above 7." },
+             { t: "The substance has a fruity smell.", ok: false, why: "Smell is not a property used to identify bases." }, { t: "The substance has a pH equal to water.", ok: false, why: "pH 7 is neutral." }, { t: "The substance has a pH less than water.", ok: false, why: "Below 7 is acidic." }],
+      c: "Feels slippery; pH greater than water", why: "Bases are slippery and have a pH above 7." },
+    { u: "mat", k: "8.6C", type: "multi", pick: 2, q: "Which observations are examples of adhesion? Select TWO correct answers.",
+      opts: [{ t: "Water molecules cling to the sides of a glass beaker.", ok: true, why: "Water sticking to glass is adhesion." }, { t: "Water climbs up a strip of paper towel dipped in a cup.", ok: true, why: "Water sticking to the paper fibers pulls it upward: adhesion." },
+             { t: "Water pulls together into round droplets on a spider web.", ok: false, why: "Water pulling together is cohesion." }, { t: "Raindrops bead up into balls on a waxy leaf.", ok: false, why: "Beading is cohesion. Water does not stick well to wax." }, { t: "A water strider stands on top of a pond.", ok: false, why: "That is surface tension, which comes from cohesion." }],
+      c: "Clinging to a glass beaker; climbing a paper towel", why: "Adhesion is water sticking to a different material." },
+    { u: "mat", k: "8.6C", q: "A water strider can walk across a pond without sinking. Which explanation BEST describes why?",
+      c: "The attraction between water molecules creates a tight layer at the surface.", why: "Cohesion at the surface makes surface tension, which can hold up a light insect.",
+      w: [{ t: "Water molecules are attracted to the insect’s legs.", why: "That would be adhesion, and it would pull the legs into the water." }, { t: "The insect’s legs push water molecules apart to make a path.", why: "If the surface broke apart, the insect would sink." }, { t: "Water molecules spread apart so the insect can move across.", why: "The molecules hold together; that is what supports the insect." }] },
+    { u: "mat", k: "8.6B", q: "A student is given the formula H₂SO₄. Using the periodic table, which elements are in this compound?",
+      c: "Hydrogen, sulfur and oxygen", why: "H = hydrogen, S = sulfur, O = oxygen.",
+      w: [{ t: "Helium, silver and oxygen", why: "Helium is He and silver is Ag." }, { t: "Helium, sulfur and osmium", why: "H is hydrogen. Osmium is Os, but here S and O are separate capital letters." }, { t: "Hydrogen, sodium and osmium", why: "Sodium is Na, and S and O are two separate elements." }] },
+    { u: "mat", k: "8.6B", q: "Potassium nitrate, KNO₃, is used in fertilizer. Which elements are in this compound?",
+      c: "Potassium, nitrogen and oxygen", why: "K = potassium, N = nitrogen, O = oxygen.",
+      w: [{ t: "Krypton, nitrogen and oxygen", why: "Krypton is Kr. K alone is potassium." }, { t: "Potassium, nickel and oxygen", why: "Nickel is Ni. N alone is nitrogen." }, { t: "Phosphorus, nitrogen and osmium", why: "Phosphorus is P, and osmium is Os. Here N and O are separate." }] },
+    { u: "mat", k: "8.6B", type: "dds", q: "The equation CaCO₃ → CaO + CO₂ shows calcium carbonate breaking down into calcium oxide and carbon dioxide. Choose the correct answer in each box.",
+      parts: [dp("Number of oxygen atoms in the reactants:", ["1", "2", "3", "4"], "3", "CaCO₃ has a subscript 3 on O."),
+              dp("Number of calcium atoms in the reactants:", ["1", "2", "3", "4"], "1", "Ca has no subscript, so there is 1."),
+              dp("Total number of oxygen atoms in the products:", ["1", "2", "3", "4"], "3", "CaO has 1 and CO₂ has 2, for a total of 3.")],
+      c: "3 oxygen, 1 calcium; 3 oxygen in the products", why: "Count subscripts. No subscript means 1 atom." },
+    { u: "mat", k: "8.6A", type: "dds", art: "models4", q: "Match each particle model with the type of matter it represents.",
+      parts: [dp("Model 1", ["element", "compound", "homogeneous mixture", "heterogeneous mixture"], "compound", "Two kinds of atoms bonded together the same way every time."),
+              dp("Model 2", ["element", "compound", "homogeneous mixture", "heterogeneous mixture"], "heterogeneous mixture", "Two kinds of particles in separate clumps, not evenly mixed."),
+              dp("Model 3", ["element", "compound", "homogeneous mixture", "heterogeneous mixture"], "element", "Only one kind of atom."),
+              dp("Model 4", ["element", "compound", "homogeneous mixture", "heterogeneous mixture"], "homogeneous mixture", "Two kinds of particles, not bonded, spread evenly.")],
+      c: "1 compound, 2 heterogeneous mixture, 3 element, 4 homogeneous mixture", why: "Look for one kind of atom (element), bonded groups (compound), and whether mixed particles are even or clumped." },
+    { u: "mat", k: "8.6A", art: "models4", q: "Four particle models represent different types of matter. Which model represents an element?",
+      c: "Model 3", why: "Model 3 has only one kind of atom.",
+      w: [{ t: "Model 1", why: "Model 1 has two kinds of atoms bonded together: a compound." }, { t: "Model 2", why: "Model 2 has two substances in clumps: a heterogeneous mixture." }, { t: "Model 4", why: "Model 4 has two substances evenly spread: a homogeneous mixture." }] },
+    { u: "mat", k: "8.6A", q: "Which of the following would be a good model for a heterogeneous mixture?",
+      c: "A bowl of trail mix with chocolate pieces spread unevenly", why: "You can see the different parts, and they are not evenly spread.",
+      w: [{ t: "A bowl of marbles that are all the same size and color", why: "Identical marbles model a single substance, like an element." }, { t: "A bowl of salt crystals of different sizes", why: "All the crystals are the same substance, salt." }, { t: "A bowl of marbles glued to cubes, all the same", why: "Identical glued pairs model a compound." }] }
+  ];
+
+  EXTRA.push(
+    { u: "spc", k: "8.9B", type: "dds", q: "Read each description. Choose the type of galaxy it describes.",
+      parts: [dp("A flat, spinning disk with a central bulge and arms where new stars are forming", ["spiral", "elliptical", "irregular"], "spiral", "Arms, a bulge and a flat disk are the marks of a spiral galaxy."),
+              dp("A smooth, oval shape full of old red and yellow stars with very little gas or dust", ["spiral", "elliptical", "irregular"], "elliptical", "Ellipticals are round to oval and made mostly of old stars."),
+              dp("No definite shape, with lots of gas, dust and young stars, pulled out of shape by a nearby galaxy’s gravity", ["spiral", "elliptical", "irregular"], "irregular", "Irregular galaxies have no regular shape.")],
+      c: "Spiral, elliptical, irregular", why: "Shape is the main clue: arms = spiral, smooth oval = elliptical, no shape = irregular." },
+    { u: "spc", k: "8.9B", type: "multi", pick: 2, q: "Which statements describe a spiral galaxy? Select TWO correct answers.",
+      opts: [{ t: "It has a flat, rotating disk with arms that wind out from the center.", ok: true, why: "The disk and arms are what make it a spiral." },
+             { t: "It has a central bulge made mostly of older stars.", ok: true, why: "The bright center of a spiral is a bulge of old stars." },
+             { t: "It has no definite shape.", ok: false, why: "That describes an irregular galaxy." },
+             { t: "It has almost no gas or dust, so no new stars form.", ok: false, why: "That describes an elliptical galaxy. Spiral arms are full of gas, dust and new stars." },
+             { t: "It is shaped like a smooth football with no disk.", ok: false, why: "That describes an elliptical galaxy." }],
+      c: "Flat rotating disk with arms; central bulge of older stars", why: "Spirals have a disk, arms and a bulge." },
+    { u: "spc", k: "8.9B", type: "matrix", q: "Which galaxy type matches each characteristic? Select ONE answer in each row.",
+      cols: ["Spiral", "Elliptical", "Irregular"],
+      rows: [{ label: "Has curved arms full of young blue stars", ans: 0, why: "Spiral arms are where young stars form." },
+             { label: "Mostly old stars and very little gas or dust", ans: 1, why: "Ellipticals have old stars and little gas or dust." },
+             { label: "No definite shape", ans: 2, why: "Irregular means no regular shape." },
+             { label: "The Milky Way", ans: 0, why: "The Milky Way is a spiral galaxy." },
+             { label: "Often pulled out of shape by a nearby galaxy’s gravity", ans: 2, why: "Irregular galaxies are often shaped by the gravity of nearby galaxies." }],
+      c: "Spiral, elliptical, irregular, spiral, irregular", why: "Use shape, star age and gas and dust to classify galaxies." },
+    { u: "spc", k: "8.9B", q: "In a spiral galaxy, where do most new stars form?",
+      c: "In the spiral arms", why: "The arms are full of gas and dust, the raw material for new stars.",
+      w: [{ t: "In the central bulge", why: "The bulge is mostly old stars." }, { t: "In the halo", why: "The halo has old stars and globular clusters, with little gas." }, { t: "Inside the black hole at the center", why: "Stars do not form inside black holes." }] },
+    { u: "spc", k: "8.9B", q: "Which type of galaxy has the LEAST new star formation?",
+      c: "Elliptical", why: "Ellipticals have very little gas and dust left, so few new stars can form.",
+      w: [{ t: "Spiral", why: "Spirals form new stars in their arms." }, { t: "Irregular", why: "Irregular galaxies usually have lots of gas, dust and young stars." }, { t: "All galaxy types form the same number of new stars", why: "Galaxy types differ. Ellipticals have little gas and dust, so they form the fewest new stars." }] },
+    { u: "spc", k: "8.9B", q: "What is at the center of the Milky Way galaxy?",
+      c: "A supermassive black hole", why: "A black hole about 4 million times the mass of the Sun sits at the center of the central bulge.",
+      w: [{ t: "The Sun", why: "The Sun is far from the center, out in a spiral arm." }, { t: "Earth", why: "Earth orbits the Sun, far from the center." }, { t: "Empty space with no stars", why: "The center is the most crowded part of the galaxy." }] },
+    { u: "spc", k: "8.9B", q: "On a dark night, the Milky Way looks like a hazy band of light across the sky. Why?",
+      c: "We are inside the flat disk, so we see billions of distant stars along the disk blended together.", why: "Looking along the disk shows many more stars than looking up or down out of it.",
+      w: [{ t: "It is a cloud of water vapor in Earth’s atmosphere.", why: "The band is starlight from our galaxy, far beyond Earth." }, { t: "It is a different galaxy far away from ours.", why: "The band is our own galaxy seen from inside." }, { t: "It is the asteroid belt of our solar system.", why: "The asteroid belt is far too dim to see this way." }] },
+    { u: "spc", k: "8.9B", q: "About how wide is the Milky Way galaxy?",
+      c: "About 100,000 light-years", why: "Light would take about 100,000 years to cross the disk.",
+      w: [{ t: "About 100 light-years", why: "That is far too small. The Sun alone is 26,000 light-years from the center." }, { t: "About 26,000 light-years", why: "That is the distance from the center to the Sun." }, { t: "About 4 light-years", why: "That is about the distance to the nearest star." }] },
+    { u: "spc", k: "8.9B", type: "ab", q: "An astronomer photographs a galaxy. It is smooth and oval, looks yellow-red, has no arms and shows very little dust.",
+      a: { q: "Part A: What type of galaxy is it?", c: "Elliptical", why: "Smooth, oval and no arms is an elliptical galaxy.", w: [{ t: "Spiral", why: "Spirals have arms and a flat disk." }, { t: "Irregular", why: "Irregular galaxies have no definite shape." }, { t: "Nebula", why: "A nebula is a cloud of gas and dust inside a galaxy, not a type of galaxy." }] },
+      b: { q: "Part B: Which evidence BEST supports your answer to Part A?", c: "Elliptical galaxies contain mostly older stars and little gas or dust, so few new stars form.", why: "Yellow-red color means old stars, and little dust matches an elliptical.", w: [{ t: "Elliptical galaxies have spiral arms full of young blue stars.", why: "Arms with young blue stars describe spirals." }, { t: "Elliptical galaxies are always pulled apart by nearby galaxies.", why: "That is often true of irregular galaxies." }, { t: "Elliptical galaxies are where our solar system is located.", why: "Our solar system is in the Milky Way, a spiral." }] },
+      c: "Part A: elliptical. Part B: mostly old stars and little gas or dust.", why: "Smooth oval shape, old stars and little dust identify an elliptical galaxy." },
+    { u: "spc", k: "8.9B", type: "dds", art: "spiralParts", q: "Use the diagram of a spiral galaxy like the Milky Way. Complete each sentence.",
+      parts: [dp("The Milky Way is a…", ["spiral galaxy", "elliptical galaxy", "irregular galaxy"], "spiral galaxy", "It has a flat disk, a central bulge and spiral arms."),
+              dp("Our solar system is located in the…", ["spiral arms", "central bulge", "halo", "exact center"], "spiral arms", "The Sun is in one of the spiral arms, out in the disk."),
+              dp("The solar system is about ___ from the center.", ["26,000 light-years", "26 light-years", "100,000 light-years", "0 light-years"], "26,000 light-years", "That is roughly two-thirds of the way from the center to the edge."),
+              dp("The part made of mostly old stars at the center is the…", ["central bulge", "spiral arms", "halo"], "central bulge", "The bulge is crowded with old stars.")],
+      c: "Spiral; spiral arms; 26,000 light-years; central bulge", why: "We live in one of the arms of a spiral galaxy, about two-thirds of the way out." },
+    { u: "spc", k: "8.9B", q: "The Sun and solar system travel in a huge orbit around the center of the Milky Way. About how long does one trip around take?",
+      c: "About 230 million years", why: "The galaxy is so big that one orbit takes hundreds of millions of years.",
+      w: [{ t: "One year", why: "One year is Earth’s trip around the Sun." }, { t: "About 27 days", why: "That is close to the Moon’s orbit around Earth." }, { t: "About 13.8 billion years", why: "That is the age of the universe." }] }
+  );
+
+  EXTRA.push(
+    { u: "frc", k: "8.7A", type: "num", unit: "N", ans: 4500, tol: 1, q: "A 1,500 kg car speeds up with an acceleration of 3 m/s². What net force is acting on the car?",
+      c: "4,500 N", why: "F = m × a = 1,500 × 3 = 4,500 N." },
+    { u: "frc", k: "8.7A", type: "num", unit: "m/s²", ans: 2, tol: 0.01, q: "A 60 kg skateboarder is pushed with a net force of 120 N. What is the skateboarder’s acceleration?",
+      c: "2 m/s²", why: "a = F ÷ m = 120 ÷ 60 = 2 m/s²." },
+    { u: "frc", k: "8.7A", type: "dds", q: "A box on a smooth floor has a 50 N force pushing it to the right and a 20 N force pushing it to the left. The box has a mass of 10 kg. Choose the correct answer in each box.",
+      parts: [dp("The net force on the box is…", ["70 N to the right", "30 N to the right", "30 N to the left", "0 N"], "30 N to the right", "Opposite forces subtract: 50 − 20 = 30 N, toward the larger force."),
+              dp("The box will…", ["accelerate to the right", "accelerate to the left", "stay at rest", "slow down and stop"], "accelerate to the right", "An unbalanced force to the right makes the box accelerate to the right."),
+              dp("The acceleration of the box is…", ["3 m/s²", "5 m/s²", "7 m/s²", "300 m/s²"], "3 m/s²", "a = F ÷ m = 30 ÷ 10 = 3 m/s².")],
+      c: "30 N to the right; accelerates right; 3 m/s²", why: "Find the net force first, then use a = F ÷ m." },
+    { u: "frc", k: "8.7B", type: "multi", pick: 2, q: "Which examples show Newton’s third law of motion? Select TWO correct answers.",
+      opts: [{ t: "A swimmer pushes backward on the pool wall and glides forward.", ok: true, why: "The swimmer pushes the wall and the wall pushes the swimmer back: an action–reaction pair." },
+             { t: "A rocket pushes exhaust gases down and the gases push the rocket up.", ok: true, why: "Equal and opposite forces on the rocket and the gas." },
+             { t: "A passenger slides forward when a bus stops suddenly.", ok: false, why: "That is inertia, Newton’s first law." },
+             { t: "A full shopping cart is harder to speed up than an empty one.", ok: false, why: "More mass, less acceleration: Newton’s second law." },
+             { t: "A rolling ball slows down on carpet.", ok: false, why: "Friction is an unbalanced force slowing the ball; this is not an action–reaction example." }],
+      c: "Swimmer pushing off the wall; rocket and exhaust gases", why: "Third-law examples have two objects pushing on each other with equal and opposite forces." },
+    { u: "frc", k: "8.7B", type: "matrix", q: "Which of Newton’s laws BEST explains each situation? Select ONE answer in each row.",
+      cols: ["1st law (inertia)", "2nd law (F = m × a)", "3rd law (action–reaction)"],
+      rows: [{ label: "A book stays on a table until someone pushes it", ans: 0, why: "An object at rest stays at rest unless an unbalanced force acts on it." },
+             { label: "The same push makes an empty wagon speed up faster than a full one", ans: 1, why: "Less mass with the same force means more acceleration." },
+             { label: "A squid shoots water backward and moves forward", ans: 2, why: "The squid pushes water back and the water pushes the squid forward." },
+             { label: "A seat belt stops a passenger from flying forward in a crash", ans: 0, why: "The passenger keeps moving forward because of inertia." }],
+      c: "1st, 2nd, 3rd, 1st", why: "Inertia = keeps doing what it was doing. F = m × a = force, mass and acceleration. Action–reaction = two objects pushing on each other." },
+    { u: "frc", k: "8.7B", type: "ab", q: "Two teams play tug-of-war. The left team pulls with 400 N and the right team pulls with 400 N. The rope does not move.",
+      a: { q: "Part A: Which statement describes the forces on the rope?", c: "The forces are balanced, so the net force is 0 N.", why: "Equal forces in opposite directions cancel out.", w: [{ t: "The forces are unbalanced, so the net force is 800 N.", why: "Opposite forces subtract, not add." }, { t: "The left team has a greater force.", why: "Both teams pull with 400 N." }, { t: "There are no forces on the rope.", why: "Both teams pull hard; the forces just cancel." }] },
+      b: { q: "Part B: Which statement BEST supports your answer to Part A?", c: "When the net force is zero, an object at rest stays at rest.", why: "Newton’s first law: no unbalanced force, no change in motion.", w: [{ t: "Heavier ropes always need more force to move.", why: "The rope’s mass is not why it stays still. The forces cancel." }, { t: "Action and reaction forces always make objects speed up.", why: "Action–reaction forces act on different objects and do not always cause motion." }, { t: "The rope stays still because gravity pulls it down.", why: "Gravity does not explain why the rope is not pulled left or right." }] },
+      c: "Part A: balanced forces, net force 0 N. Part B: an object at rest stays at rest when the net force is zero.", why: "Balanced forces cause no change in motion." },
+    { u: "frc", k: "8.7B", q: "At a convergent boundary, two tectonic plates push into each other. Which of Newton’s laws explains why each plate pushes on the other with the same amount of force?",
+      c: "Newton’s third law", why: "When one plate pushes on the other, the other pushes back with an equal and opposite force.",
+      w: [{ t: "Newton’s first law", why: "The first law explains why plates keep moving or stay still, not the equal pushes." }, { t: "Newton’s second law", why: "The second law relates force, mass and acceleration, not equal and opposite forces." }, { t: "The law of conservation of mass", why: "Conservation of mass is about chemical reactions." }] },
+    { u: "frc", k: "8.7B", q: "On a spinning amusement park ride, riders feel pushed against the outside wall. Which explanation is BEST?",
+      c: "The riders’ bodies tend to keep moving in a straight line because of inertia, but the wall pushes them into a circle.", why: "Newton’s first law: objects keep moving in a straight line unless a force changes their motion.",
+      w: [{ t: "The ride pushes the riders outward with a reaction force.", why: "Nothing pushes riders outward; their bodies just try to go straight." }, { t: "Riders with more mass accelerate faster around the ride.", why: "More mass would need more force for the same acceleration." }, { t: "Gravity pulls the riders toward the wall.", why: "Gravity pulls down, not sideways toward the wall." }] },
+    { u: "wav", k: "8.8A", type: "dds", art: "wave", q: "Use the wave diagram. Choose the correct term for each description.",
+      parts: [dp("The distance from one crest to the next crest", ["amplitude", "wavelength", "frequency", "trough"], "wavelength", "Wavelength is measured crest to crest."),
+              dp("The height from the resting point to a crest", ["amplitude", "wavelength", "frequency", "trough"], "amplitude", "Amplitude is measured from the resting point."),
+              dp("The number of waves that pass a point each second", ["amplitude", "wavelength", "frequency", "trough"], "frequency", "Frequency is waves per second, in hertz."),
+              dp("The lowest point of the wave", ["amplitude", "wavelength", "frequency", "trough"], "trough", "The trough is the bottom of a wave.")],
+      c: "Wavelength, amplitude, frequency, trough", why: "Know the four parts: wavelength, amplitude, frequency, crest and trough." },
+    { u: "wav", k: "8.8A", type: "num", unit: "Hz", ans: 4, tol: 0.01, q: "A student counts 12 wave crests passing a marker in 3 seconds. What is the frequency of the wave?",
+      c: "4 Hz", why: "Frequency = waves ÷ seconds = 12 ÷ 3 = 4 waves per second = 4 Hz." },
+    { u: "wav", k: "8.8A", type: "multi", pick: 2, q: "Which statements are true for ALL electromagnetic waves? Select TWO correct answers.",
+      opts: [{ t: "They can travel through empty space (a vacuum).", ok: true, why: "EM waves do not need a medium." }, { t: "They travel at the speed of light in space.", ok: true, why: "Every EM wave travels at the same speed in a vacuum." },
+             { t: "They all have the same frequency.", ok: false, why: "EM waves range from low-frequency radio to high-frequency gamma rays." }, { t: "They need a medium such as air or water.", ok: false, why: "Only mechanical waves need a medium." }, { t: "They all carry the same amount of energy.", ok: false, why: "Higher-frequency EM waves carry more energy." }],
+      c: "Travel through empty space; travel at the speed of light", why: "EM waves differ in wavelength, frequency and energy, but all share these two traits." },
+    { u: "wav", k: "8.8A", art: "waveXY", q: "Look at Wave X and Wave Y. Which wave has the higher frequency?",
+      c: "Wave X, because it has the shorter wavelength", why: "At the same speed, a shorter wavelength means more waves pass each second.",
+      w: [{ t: "Wave Y, because it has the greater amplitude", why: "Amplitude does not set frequency." }, { t: "Wave Y, because it has the longer wavelength", why: "A longer wavelength means a lower frequency." }, { t: "They have the same frequency", why: "Wave X has more crests in the same distance, so its frequency is higher." }] },
+    { u: "wav", k: "8.8A", q: "Which list shows electromagnetic waves in order from LEAST energy to MOST energy?",
+      c: "Radio, infrared, ultraviolet, gamma rays", why: "Energy increases from radio toward gamma rays.",
+      w: [{ t: "Gamma rays, ultraviolet, infrared, radio", why: "This is most to least energy, backward." }, { t: "Infrared, radio, gamma rays, ultraviolet", why: "Radio has less energy than infrared, and gamma rays have the most." }, { t: "Radio, ultraviolet, infrared, gamma rays", why: "Infrared has less energy than ultraviolet." }] },
+    { u: "wav", k: "8.8B", type: "dds", q: "Match each use to the electromagnetic wave that is used for it.",
+      parts: [dp("Heating leftover food", ["radio waves", "microwaves", "ultraviolet", "X-rays", "gamma rays"], "microwaves", "Water in food absorbs microwaves and heats up."),
+              dp("Sterilizing drinking water", ["radio waves", "microwaves", "ultraviolet", "X-rays", "gamma rays"], "ultraviolet", "UV damages the DNA of germs."),
+              dp("Taking a picture of a broken bone", ["radio waves", "microwaves", "ultraviolet", "X-rays", "gamma rays"], "X-rays", "Bone absorbs X-rays, making a shadow image."),
+              dp("Destroying cancer cells", ["radio waves", "microwaves", "ultraviolet", "X-rays", "gamma rays"], "gamma rays", "Gamma rays carry the most energy and can destroy cancer cells."),
+              dp("Broadcasting music to car radios", ["radio waves", "microwaves", "ultraviolet", "X-rays", "gamma rays"], "radio waves", "Radio waves carry signals over long distances.")],
+      c: "Microwaves, ultraviolet, X-rays, gamma rays, radio waves", why: "Each job uses the part of the spectrum with the right energy." },
+    { u: "wav", k: "8.8B", type: "ab", q: "A doctor needs an image of a patient’s broken arm. The doctor uses X-rays, not radio waves.",
+      a: { q: "Part A: Why are X-rays used to make the image?", c: "X-rays pass through soft tissue but are absorbed by bone.", why: "That difference makes the bone show up on the image.", w: [{ t: "X-rays have a longer wavelength than radio waves.", why: "X-rays have a much shorter wavelength." }, { t: "X-rays travel faster than radio waves.", why: "All EM waves travel at the same speed in space." }, { t: "X-rays are absorbed by soft tissue but pass through bone.", why: "It is the opposite: bone absorbs X-rays." }] },
+      b: { q: "Part B: Which statement BEST explains why X-rays can pass through skin?", c: "X-rays have a short wavelength and high frequency, so they carry a lot of energy.", why: "High-energy waves can pass through soft tissue.", w: [{ t: "X-rays have a long wavelength and low frequency, so they carry little energy.", why: "That describes radio waves." }, { t: "X-rays need a medium, so they travel through the body’s water.", why: "EM waves do not need a medium." }, { t: "X-rays have a greater amplitude than all other waves.", why: "Amplitude is not what lets X-rays pass through skin." }] },
+      c: "Part A: pass through soft tissue, absorbed by bone. Part B: short wavelength, high frequency, high energy.", why: "High energy lets X-rays pass through soft tissue; dense bone absorbs them." },
+    { u: "wav", k: "8.8B", q: "Infrared waves are used in TV remote controls and night-vision cameras. How do infrared waves compare with visible light?",
+      c: "Infrared has a longer wavelength, lower frequency and less energy than visible light.", why: "Infrared sits just past red light on the long-wavelength side of the spectrum.",
+      w: [{ t: "Infrared has a shorter wavelength and more energy than visible light.", why: "That describes ultraviolet." }, { t: "Infrared travels faster than visible light.", why: "All EM waves travel at the same speed in space." }, { t: "Infrared is a sound wave, not an electromagnetic wave.", why: "Infrared is part of the electromagnetic spectrum." }] }
+  );
+  QUIZ = QUIZ.concat(EXTRA);
+
+  var UNAME = {}; UNITS.forEach(function (u) { UNAME[u.id] = u.short; });
+
+  /* ---------- build the study guide ---------- */
+  function tableHTML(rows) { return '<div class="tbl"><table><thead><tr>' + rows[0].map(function (c) { return '<th>' + c + '</th>'; }).join('') + '</tr></thead><tbody>' + rows.slice(1).map(function (r) { return '<tr>' + r.map(function (c) { return '<td>' + c + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></div>'; }
+  /* ---------- galaxy characteristics chart ---------- */
+  var GX = { types: ['Irregular', 'Spiral', 'Elliptical'], rows: [
+    ['Shape', 'No definite shape', 'Flat, spinning disk with a central bulge and arms', 'Round, oval or football-shaped'],
+    ['Spiral arms?', 'No', 'Yes', 'No'],
+    ['Central bulge?', 'No', 'Yes, bright and crowded', 'The whole galaxy is a smooth glow, brightest in the middle'],
+    ['Age of stars', 'Mostly young', 'Old in the bulge, young in the arms', 'Mostly old'],
+    ['Color', 'Bluish', 'Blue-white arms, yellow center', 'Yellow-red'],
+    ['Gas and dust', 'Lots', 'Lots, mainly in the arms', 'Very little'],
+    ['New stars forming?', 'Yes, many', 'Yes, in the arms', 'Very few or none'],
+    ['Size', 'Usually small', 'Medium to large', 'Tiny to the largest galaxies known'],
+    ['Memory clue', '“Irregular” = no regular shape, a messy blob', 'Looks like a pinwheel', '“Elliptical” = ellipse, an oval or egg']] };
+  function galaxyChart(hide) {
+    var cell = function (v) { return hide ? '<span class="ans" tabindex="0">' + v + '</span>' : v; };
+    return '<div class="tbl"><table class="gxt"><thead><tr><th>Characteristic</th>' + GX.types.map(function (ty) { return '<th>' + ty + '</th>'; }).join('') + '</tr></thead><tbody>' +
+      '<tr><td><strong>Picture</strong></td>' + GX.types.map(function (ty) { return '<td>' + FIG.gx(ty.toLowerCase()) + '</td>'; }).join('') + '</tr>' +
+      GX.rows.map(function (r) { return '<tr><td><strong>' + r[0] + '</strong></td>' + r.slice(1).map(function (v) { return '<td>' + cell(v) + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></div>';
+  }
+
+  $('unit-links').innerHTML = UNITS.map(function (u, i) { return '<a class="btn" href="#u-' + u.id + '" data-jump="u-' + u.id + '">' + u.short + '</a>'; }).join('');
+  $('guide-body').innerHTML = UNITS.map(function (u, i) {
+    return '<div class="unit-h" id="u-' + u.id + '"><h2 class="h2">' + u.n + '</h2></div>' +
+      '<div class="two">' + u.teks.map(function (x) { return '<div class="box hot"><span class="chip">TEKS ' + x.k + '</span><p><strong>' + x.name + '.</strong> ' + x.st + '</p></div>'; }).join('') + '</div>' +
+      u.teks.map(function (x) {
+        return '<div class="box" id="g-' + x.k.replace('.', '-') + '"><span class="chip">TEKS ' + x.k + '</span><h3 class="h3">' + x.name + '</h3>' +
+          (x.formula ? '<div class="formula">' + x.formula + '</div>' : '') +
+          (x.pts.length ? '<ul>' + x.pts.map(function (p) { return '<li>' + p + '</li>'; }).join('') + '</ul>' : '') +
+          (x.fig ? '<div class="fig">' + FIG[x.fig]() + '</div>' : '') + (x.fig2 ? '<div class="fig">' + FIG[x.fig2]() + '</div>' : '') +
+          (x.table ? tableHTML(x.table) : '') + (x.more0 ? '<h3 class="h3">Galaxy characteristics</h3>' + galaxyChart(false) : '') + (x.more || '') +
+          '<details class="acc"><summary>Words to know</summary><div class="in2"><dl class="vocab">' + VOCAB.filter(function (v) { return v[1] === x.k; }).map(function (v) { return '<div><dt>' + v[2] + '</dt><dd>' + v[3] + '</dd></div>'; }).join('') + '</dl></div></details>' +
+          '<p class="avoid"><strong>Mistake to avoid:</strong> ' + x.avoid + '</p></div>';
+      }).join('');
+  }).join('');
+  $('vocab-list').innerHTML = VOCAB.map(function (v) { return '<div><dt>' + v[2] + ' <span class="chip" style="font-size:11px">' + v[1] + '</span></dt><dd>' + v[3] + '</dd></div>'; }).join('');
+  document.querySelectorAll('[data-jump]').forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); var el = $(a.getAttribute('data-jump')); if (el) el.scrollIntoView({ behavior: 'smooth' }); }); });
+
+  /* ---------- charts ---------- */
+  function ans(s) { return '<span class="ans" tabindex="0">' + s + '</span>'; }
+  function chart(title, head, rows) { return '<h3 class="h3">' + title + '</h3><div class="tbl"><table><thead><tr>' + head.map(function (h) { return '<th>' + h + '</th>'; }).join('') + '</tr></thead><tbody>' + rows.map(function (r) { return '<tr><td><strong>' + r[0] + '</strong></td>' + r.slice(1).map(function (c) { return '<td>' + ans(c) + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></div>'; }
+  $('charts-body').innerHTML =
+    '<h3 class="h3">Galaxy characteristics (8.9B)</h3>' + galaxyChart(true) +
+    chart('Classify the matter (8.6A)', ['Substance', 'Element, compound or mixture?', 'Why'], [['Gold (Au)', 'Element', 'Only one kind of atom'], ['Water (H₂O)', 'Compound', 'H and O bonded in a fixed ratio'], ['Salt water', 'Homogeneous mixture', 'Looks the same throughout'], ['Trail mix', 'Heterogeneous mixture', 'You can see the different parts'], ['Air', 'Homogeneous mixture', 'Gases evenly mixed'], ['Carbon dioxide (CO₂)', 'Compound', 'C and O bonded']]) +
+    chart('Count the atoms (8.6B, 8.6E)', ['Formula', 'Atoms of each element', 'Total atoms'], [['H₂O', '2 H, 1 O', '3'], ['3H₂O', '6 H, 3 O', '9'], ['CO₂', '1 C, 2 O', '3'], ['6O₂', '12 O', '12'], ['C₆H₁₂O₆', '6 C, 12 H, 6 O', '24'], ['NaHCO₃', '1 Na, 1 H, 1 C, 3 O', '6']]) +
+    chart('Acids vs. bases (8.6D)', ['Property', 'Acid', 'Base'], [['pH', 'Below 7', 'Above 7'], ['Taste', 'Sour', 'Bitter'], ['Feel', 'Can sting', 'Slippery'], ['Litmus', 'Blue turns red', 'Red turns blue'], ['Example', 'Lemon juice, vinegar', 'Soap, bleach, baking soda']]) +
+    chart('Water properties (8.6C)', ['Property', 'Meaning', 'Real-life example'], [['Cohesion', 'Water sticks to water', 'Round water droplets'], ['Adhesion', 'Water sticks to other things', 'Water climbing a paper towel'], ['Surface tension', 'Skin on the surface from cohesion', 'Water striders walking on water'], ['Capillary action', 'Adhesion + cohesion move water up a tube', 'Water moving up a plant’s xylem']]) +
+    chart('Newton’s laws in action (8.7B)', ['Example', 'Which law?', 'Why'], [['Body moves forward when a car stops', '1st law', 'Inertia: keeps moving'], ['Heavier bowling ball is harder to speed up', '2nd law', 'More mass, less acceleration'], ['Rocket pushes gas down, goes up', '3rd law', 'Action–reaction'], ['Swimmer pushes wall, moves forward', '3rd law', 'Wall pushes back'], ['Calculating F = m × a', '2nd law', 'Force, mass, acceleration']]) +
+    chart('Electromagnetic spectrum (8.8A, 8.8B)', ['Wave', 'Frequency', 'Wavelength', 'Energy', 'Use'], [['Radio', 'Lowest', 'Longest', 'Lowest', 'Radio, TV, Wi-Fi'], ['Microwave', 'Low', 'Long', 'Low', 'Microwave ovens, cell phones'], ['Infrared', 'Medium', 'Medium', 'Medium', 'Remotes, heat lamps, fiber optics'], ['Visible light', 'Medium', 'Medium', 'Medium', 'Seeing, fiber optics'], ['Ultraviolet', 'High', 'Short', 'High', 'Sterilizing germs, causes sunburn'], ['X-ray', 'Higher', 'Shorter', 'Higher', 'Images of bones'], ['Gamma ray', 'Highest', 'Shortest', 'Highest', 'Radiation therapy']]) +
+    chart('Star life cycle (8.9A)', ['Stage', 'Average star (Sun)', 'Massive star'], [['1', 'Nebula', 'Nebula'], ['2', 'Protostar', 'Protostar'], ['3', 'Main sequence', 'Main sequence'], ['4', 'Red giant', 'Red supergiant'], ['5', 'Planetary nebula', 'Supernova'], ['6', 'White dwarf', 'Neutron star or black hole']]) +
+    chart('H-R diagram regions (8.9A)', ['Region', 'Temperature', 'Brightness'], [['Main sequence', 'Hot to cool (diagonal)', 'Bright to dim'], ['Giants and supergiants (top right)', 'Cool', 'Very bright'], ['White dwarfs (bottom left)', 'Hot', 'Dim']]) +
+    chart('Parts of a spiral galaxy (8.9B)', ['Part', 'Description', 'Kind of stars'], [['Central bulge', 'Bright, crowded center with a black hole', 'Mostly old'], ['Spiral arms', 'Curved arms with gas, dust and nebulae', 'Young, hot, blue'], ['Disk', 'Flat, spinning part that holds the arms', 'Mix of young and old'], ['Halo', 'Faint sphere around the disk with globular clusters', 'Old']]) +
+    chart('Milky Way facts (8.9B)', ['Question', 'Answer'], [['What type of galaxy?', 'Spiral'], ['How wide?', 'About 100,000 light-years'], ['How many stars?', 'About 100 to 400 billion'], ['What is at the center?', 'A supermassive black hole'], ['Where is our solar system?', 'In one of the spiral arms, about two-thirds of the way out'], ['How far from the center?', 'About 26,000 light-years'], ['How long for the Sun to orbit the center?', 'About 230 million years'], ['Why it looks like a band in the sky', 'We see the flat disk from inside it']]) +
+    chart('Evidence for the Big Bang (8.9C)', ['Evidence', 'What scientists observed', 'What it shows'], [['Redshift', 'Light from distant galaxies is stretched toward red', 'Galaxies are moving apart; the universe is expanding'], ['Cosmic microwave background', 'Faint microwave radiation in every direction', 'Leftover heat from the early universe'], ['Hydrogen and helium', 'The universe is mostly these light elements', 'Matches Big Bang predictions']]);
+
+  /* ---------- TEKS checklist ---------- */
+  var done = {}; try { done = JSON.parse(localStorage.getItem('mms8-final-teks') || '{}'); } catch (e) {}
+  var ALLT = []; UNITS.forEach(function (u) { u.teks.forEach(function (x) { ALLT.push(x); }); });
+  function renderCheck() {
+    $('ck-list').innerHTML = ALLT.map(function (x) { return '<label><input type="checkbox" data-k="' + x.k + '"' + (done[x.k] ? ' checked' : '') + '><span><b>' + x.k + '</b> ' + x.name + ': ' + x.st + '</span></label>'; }).join('');
+    var n = ALLT.filter(function (x) { return done[x.k]; }).length;
+    $('ck-count').textContent = n + ' of ' + ALLT.length + ' TEKS checked off'; $('ck-bar').style.width = (n / ALLT.length * 100) + '%';
+    $('ck-list').querySelectorAll('input').forEach(function (b) { b.addEventListener('change', function () { done[b.getAttribute('data-k')] = b.checked; try { localStorage.setItem('mms8-final-teks', JSON.stringify(done)); } catch (e) {} renderCheck(); }); });
+  }
+  renderCheck();
+
+  function unitPicker(id, val, total) {
+    return '<select class="pick" id="' + id + '" aria-label="Choose a unit"><option value="all"' + (val === 'all' ? ' selected' : '') + '>All topics (' + total('all') + ')</option>' + UNITS.map(function (u, i) { return '<option value="' + u.id + '"' + (val === u.id ? ' selected' : '') + '>' + u.short + ' (' + total(u.id) + ')</option>'; }).join('') + '</select>';
+  }
+
+  /* ---------- flash cards ---------- */
+  var CARDS = VOCAB.map(function (v, i) { return { id: 'c' + i, u: v[0], tag: 'TEKS ' + v[1], term: v[2], def: v[3] }; });
+  var cv = $('view-cards');
+  var C = { deck: [], idx: 0, flipped: false, res: {}, first: 'term', done: false, unit: 'all' };
+  function cardPool() { return CARDS.filter(function (c) { return C.unit === 'all' || c.u === C.unit; }); }
+  function startDeck(list, sh) { C.deck = sh ? shuffle(list) : list.slice(); C.idx = 0; C.flipped = false; C.res = {}; C.done = false; renderCards(); }
+  function counts() { var g = 0, m = 0; C.deck.forEach(function (c) { if (C.res[c.id] === 'got') g++; else if (C.res[c.id] === 'miss') m++; }); return { g: g, m: m }; }
+  function cardTop() {
+    return '<h2 class="h2">Flash Cards</h2><div class="bar">' + unitPicker('c-unit', C.unit, function (u) { return CARDS.filter(function (c) { return u === 'all' || c.u === u; }).length; }) +
+      '<div class="seg" role="group" aria-label="Start each card with"><button type="button" data-first="term" aria-pressed="' + (C.first === 'term') + '">Term first</button><button type="button" data-first="definition" aria-pressed="' + (C.first === 'definition') + '">Definition first</button></div>' +
+      '<button class="btn" type="button" id="c-shuffle">Shuffle deck</button></div>';
+  }
+  function bindTop() {
+    $('c-unit').addEventListener('change', function () { C.unit = $('c-unit').value; startDeck(cardPool(), true); });
+    cv.querySelectorAll('[data-first]').forEach(function (b) { b.addEventListener('click', function () { C.first = b.getAttribute('data-first'); C.flipped = false; renderCards(); }); });
+    $('c-shuffle').addEventListener('click', function () { startDeck(cardPool(), true); });
+  }
+  function renderCards() {
+    if (C.done) { renderSummary(); return; }
+    var c = C.deck[C.idx], n = C.deck.length, k = counts(), st = C.res[c.id];
+    var front = C.first === 'definition'
+      ? '<span class="chip">' + c.tag + ' · ' + UNAME[c.u] + '</span><div class="front-center"><p class="flip-hint">Which term matches this definition?</p><p class="def" style="font-size:clamp(20px,5vw,26px);line-height:1.35">' + esc(c.def) + '</p><p class="flip-hint">Tap the card to flip it</p></div>'
+      : '<span class="chip">' + c.tag + ' · ' + UNAME[c.u] + '</span><div class="front-center"><h2 class="term">' + esc(c.term) + '</h2><p class="flip-hint">Say the meaning in your own words, then tap the card to check.</p></div>';
+    var back = '<span class="chip">' + c.tag + '</span><div class="front-center"><h2 class="term" style="font-size:clamp(26px,6vw,36px)">' + esc(c.term) + '</h2><p class="def">' + esc(c.def) + '</p></div>';
+    cv.innerHTML = cardTop() +
+      '<div class="meter"><div class="meter-top"><span>Card ' + (C.idx + 1) + ' of ' + n + '</span><span aria-live="polite">Got it ' + k.g + ' · Study again ' + k.m + '</span></div><div class="track"><i class="got" style="width:' + (k.g / n * 100) + '%"></i><i class="miss" style="width:' + (k.m / n * 100) + '%"></i></div></div>' +
+      (st === 'got' ? '<span class="state-pill got">Marked: got it</span>' : st === 'miss' ? '<span class="state-pill miss">Marked: study again</span>' : '') +
+      '<div class="stage"><button type="button" class="card' + (C.flipped ? ' flipped' : '') + '" id="c-card" aria-label="Flash card. Press to flip."><div class="face front" aria-hidden="' + C.flipped + '">' + front + '</div><div class="face back" aria-hidden="' + (!C.flipped) + '">' + back + '</div></button></div>' +
+      '<div class="actions"><div class="grp"><button class="btn" type="button" id="c-prev">Back</button><button class="btn" type="button" id="c-next">Skip</button></div><div class="grp"><button class="btn" type="button" id="c-miss"' + (C.flipped ? '' : ' disabled') + '>Study again</button><button class="btn good" type="button" id="c-got"' + (C.flipped ? '' : ' disabled') + '>Got it</button></div></div>' +
+      '<p class="note">' + (C.flipped ? 'Be honest. Cards you miss go into a retry deck at the end.' : 'Flip the card to unlock Got it and Study again. Arrow keys move between cards.') + '</p>';
+    bindTop();
+    $('c-card').addEventListener('click', function () { C.flipped = !C.flipped; $('c-card').classList.toggle('flipped', C.flipped); setTimeout(renderCards, 0); });
+    $('c-prev').addEventListener('click', function () { go(-1); }); $('c-next').addEventListener('click', function () { go(1); });
+    $('c-got').addEventListener('click', function () { mark('got'); }); $('c-miss').addEventListener('click', function () { mark('miss'); });
+  }
+  function go(d) { C.idx = (C.idx + d + C.deck.length) % C.deck.length; C.flipped = false; renderCards(); }
+  function mark(v) {
+    C.res[C.deck[C.idx].id] = v;
+    if (!C.deck.some(function (x) { return !C.res[x.id]; })) { C.done = true; renderCards(); return; }
+    for (var i = 1; i <= C.deck.length; i++) { var j = (C.idx + i) % C.deck.length; if (!C.res[C.deck[j].id]) { C.idx = j; break; } }
+    C.flipped = false; renderCards();
+  }
+  function renderSummary() {
+    var k = counts(), n = C.deck.length, missed = C.deck.filter(function (c) { return C.res[c.id] === 'miss'; });
+    cv.innerHTML = cardTop() + '<div class="qcard"><p class="eyebrow">Deck complete</p><p class="score">' + k.g + ' of ' + n + '</p><p>' + (missed.length ? 'You marked ' + missed.length + ' card' + (missed.length === 1 ? '' : 's') + ' to study again.' : 'You got every card. Shuffle to test yourself in a new order.') + '</p>' +
+      (missed.length ? '<ul class="review">' + missed.map(function (c) { return '<li><p class="q">' + esc(c.term) + '</p><p class="w">' + esc(c.def) + '</p></li>'; }).join('') + '</ul>' : '') +
+      '<div class="actions"><div class="grp">' + (missed.length ? '<button class="btn primary" type="button" id="s-retry">Retry missed (' + missed.length + ')</button>' : '') + '<button class="btn' + (missed.length ? '' : ' primary') + '" type="button" id="s-shuf">Shuffle all and restart</button></div></div></div>';
+    bindTop();
+    if (missed.length) $('s-retry').addEventListener('click', function () { startDeck(missed, true); });
+    $('s-shuf').addEventListener('click', function () { startDeck(cardPool(), true); });
+  }
+
+  /* ---------- progress tracking ---------- */
+  var STATS = {}; try { STATS = JSON.parse(localStorage.getItem('mms8-final-stats') || '{}'); } catch (e) {}
+  function saveStats() { try { localStorage.setItem('mms8-final-stats', JSON.stringify(STATS)); } catch (e) {} }
+  function record(k, ok) { var a = STATS[k] || (STATS[k] = []); a.push(ok ? 1 : 0); if (a.length > 10) a.shift(); saveStats(); }
+  function level(r, n) {
+    if (!n) return { c: 'none', t: 'Not tried yet' };
+    var p = r / n * 100;
+    return p < 70 ? { c: 'bad', t: 'Needs work' } : p < 90 ? { c: 'mid', t: 'Almost there' } : { c: 'good', t: 'Got it' };
+  }
+  function tname(k) { var f = ALLT.filter(function (x) { return x.k === k; })[0]; return f ? f.name : ''; }
+  function tunit(k) { var f = UNITS.filter(function (u) { return u.teks.some(function (x) { return x.k === k; }); })[0]; return f; }
+  function teksRow(k, r, n, note) {
+    var L = level(r, n), p = n ? Math.round(r / n * 100) : 0;
+    return '<div class="pgrow"><div class="pgtop"><span><b>' + k + '</b> ' + tname(k) + '</span><span class="lv ' + L.c + '">' + L.t + '</span></div>' +
+      '<div class="track"><i class="' + (L.c === 'bad' ? 'miss bad' : 'got') + '" style="width:' + p + '%"></i></div>' +
+      '<div class="pgbot"><span class="note">' + (n ? r + ' of ' + n + ' correct (' + p + '%)' + (note || '') : 'No quiz answers yet') + '</span>' +
+      '<span class="grp"><button type="button" class="btn sm" data-review="' + k + '">Review notes</button><button type="button" class="btn sm" data-practice="' + k + '">Practice this TEKS</button></span></div></div>';
+  }
+  function bindPg(root) {
+    root.querySelectorAll('[data-review]').forEach(function (b) { b.addEventListener('click', function () { goReview(b.getAttribute('data-review')); }); });
+    root.querySelectorAll('[data-practice]').forEach(function (b) { b.addEventListener('click', function () { Q.unit = 'k:' + b.getAttribute('data-practice'); startQuiz(quizPool()); location.hash = 'quiz'; window.scrollTo(0, 0); }); });
+  }
+  function goReview(k) {
+    location.hash = 'guide';
+    setTimeout(function () { var el = $('g-' + k.replace('.', '-')); if (el) el.scrollIntoView({ behavior: 'smooth' }); }, 50);
+  }
+  function renderProgress() {
+    var tried = ALLT.filter(function (x) { return (STATS[x.k] || []).length; });
+    var rs = function (k) { var a = STATS[k] || []; return { r: a.reduce(function (s, v) { return s + v; }, 0), n: a.length }; };
+    var weak = tried.map(function (x) { var q = rs(x.k); return { k: x.k, r: q.r, n: q.n, p: q.r / q.n }; }).filter(function (x) { return x.p < 0.9; }).sort(function (a, b) { return a.p - b.p; });
+    var html = '';
+    if (!tried.length) html += '<div class="box hot"><h3 class="h3">Start here</h3><p>Take a practice quiz for any topic. When you finish, this page will show which TEKS you have mastered and which ones need more work.</p><p><a class="btn primary" href="#quiz">Go to the practice quiz</a></p></div>';
+    else if (!weak.length) html += '<div class="box hot"><h3 class="h3">Great work!</h3><p>Every TEKS you have practiced is at 90% or higher. Take any topic quizzes you have not tried yet, or the Mixed review, to make sure.</p></div>';
+    else html += '<div class="box hot"><h3 class="h3">Work on these first</h3><p>These are your lowest-scoring TEKS. Review the notes, then practice just that TEKS until it says “Got it.”</p>' + weak.slice(0, 3).map(function (x) { return teksRow(x.k, x.r, x.n); }).join('') + '</div>';
+    html += UNITS.map(function (u) {
+      var tot = u.teks.reduce(function (s, x) { var q = rs(x.k); s.r += q.r; s.n += q.n; return s; }, { r: 0, n: 0 });
+      var L = level(tot.r, tot.n);
+      return '<div class="box"><div class="pgtop"><h3 class="h3">' + u.n + '</h3><span class="lv ' + L.c + '">' + L.t + '</span></div>' + u.teks.map(function (x) { var q = rs(x.k); return teksRow(x.k, q.r, q.n); }).join('') + '</div>';
+    }).join('');
+    if (tried.length) html += '<p><button type="button" class="btn" id="pg-reset">Clear my quiz progress</button></p>';
+    $('pg-body').innerHTML = html; bindPg($('pg-body'));
+    if ($('pg-reset')) { var armed = false; $('pg-reset').addEventListener('click', function () { if (!armed) { armed = true; this.textContent = 'Tap again to clear all progress'; return; } STATS = {}; saveStats(); renderProgress(); }); }
+  }
+
+  /* ---------- practice quiz ---------- */
+  var qv = $('view-quiz'), LET = ['A', 'B', 'C', 'D', 'E'];
+  var TYPE_LABEL = { dds: 'Drop-down', multi: 'Select TWO', ab: 'Part A / Part B', matrix: 'Grid', num: 'Type your answer', write: 'Written response' };
+  var Q = { list: [], i: 0, score: 0, missed: [], unit: 'mat', byU: {} };
+  function quizPool() { return QUIZ.filter(function (x) { return Q.unit === 'all' || x.u === Q.unit || Q.unit === 'k:' + x.k; }); }
+  function mcOpts(x) { return shuffle([{ t: x.c, ok: true, why: x.why }].concat(x.w.map(function (w) { return { t: w.t, ok: false, why: w.why }; }))); }
+  function startQuiz(src) {
+    Q.list = shuffle(src).map(function (x) {
+      var it = { x: x, done: false, ok: false };
+      if (!x.type) { it.opts = mcOpts(x); it.picked = -1; }
+      if (x.type === 'multi') { it.opts = shuffle(x.opts); it.sel = []; }
+      if (x.type === 'dds') it.sel = x.parts.map(function () { return ''; });
+      if (x.type === 'matrix') it.sel = x.rows.map(function () { return -1; });
+      if (x.type === 'ab') { it.oa = mcOpts(x.a); it.ob = mcOpts(x.b); it.sa = -1; it.sb = -1; }
+      if (x.type === 'num') it.val = '';
+      if (x.type === 'write') { it.val = ''; it.shown = false; }
+      return it;
+    });
+    Q.i = 0; Q.score = 0; Q.missed = []; Q.byU = {}; Q.byK = {}; renderQuiz();
+  }
+  function quizTop() {
+    var tabs = UNITS.map(function (u) { return { id: u.id, n: u.n }; }).concat([{ id: 'all', n: 'Mixed review (all topics)' }]);
+    var cur = tabs.filter(function (t) { return t.id === Q.unit; })[0] || { n: 'TEKS ' + Q.unit.slice(2) + ': ' + tname(Q.unit.slice(2)) };
+    return '<h2 class="h2">Practice Quiz</h2><p class="note">Pick a topic. Each topic is its own quiz.</p>' +
+      '<div class="cta qtabs" role="group" aria-label="Choose a quiz">' + tabs.map(function (t) {
+        var n = QUIZ.filter(function (x) { return t.id === 'all' || x.u === t.id; }).length;
+        return '<button type="button" class="btn" data-qu="' + t.id + '" aria-pressed="' + (t.id === Q.unit) + '">' + t.n + ' <span class="qn">' + n + '</span></button>';
+      }).join('') + '</div>' +
+      '<div class="bar"><h3 class="h3">' + cur.n + ' Quiz</h3><button class="btn" type="button" id="q-restart">Start over</button></div>';
+  }
+  function bindQTop() {
+    qv.querySelectorAll('[data-qu]').forEach(function (b) { b.addEventListener('click', function () { Q.unit = b.getAttribute('data-qu'); startQuiz(quizPool()); window.scrollTo(0, 0); }); });
+    $('q-restart').addEventListener('click', function () { startQuiz(quizPool()); });
+  }
+  function finish(it, ok) {
+    it.done = true; it.ok = ok;
+    var s = Q.byU[it.x.u] || (Q.byU[it.x.u] = { r: 0, n: 0 }); s.n++;
+    if (ok) { Q.score++; s.r++; } else Q.missed.push(it.x);
+    var t = Q.byK[it.x.k] || (Q.byK[it.x.k] = { r: 0, n: 0 }); t.n++; if (ok) t.r++;
+    record(it.x.k, ok);
+    renderQuiz();
+    var f = qv.querySelector('.fb'); if (f && f.scrollIntoView) f.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  }
+  function optList(opts, picked, done, name, multiSel) {
+    return '<div class="opts">' + opts.map(function (o, k) {
+      var on = multiSel ? multiSel.indexOf(k) > -1 : picked === k;
+      var cls = 'opt' + (done ? (o.ok ? ' right' : (on ? ' wrong' : '')) : (on ? ' sel' : ''));
+      return '<button type="button" class="' + cls + '" data-' + name + '="' + k + '" aria-pressed="' + on + '"' + (done ? ' disabled' : '') + '><span class="k">' + LET[k] + '</span><span class="t">' + esc(o.t) + '</span></button>';
+    }).join('') + '</div>';
+  }
+  function fbBox(ok, head, body) { return '<div class="fb ' + (ok ? 'right' : 'wrong') + '"><strong>' + head + '</strong>' + body + '</div>'; }
+  function renderQuiz() {
+    if (Q.i >= Q.list.length) { renderResults(); return; }
+    var it = Q.list[Q.i], x = it.x, n = Q.list.length, ty = x.type || 'mc', body = '', fb = '', check = '';
+    if (ty === 'mc') {
+      body = optList(it.opts, it.picked, it.done, 'k');
+      if (it.done) { var pk = it.opts[it.picked]; fb = pk.ok ? fbBox(true, 'Correct!', esc(x.why)) : fbBox(false, 'Not quite.', esc(pk.why)) + fbBox(true, 'The correct answer: ' + esc(x.c), esc(x.why)); }
+    } else if (ty === 'multi') {
+      body = '<p class="flip-hint">Select ' + x.pick + ' answers.</p>' + optList(it.opts, -1, it.done, 'k', it.sel);
+      if (it.done) fb = it.opts.map(function (o, k) { var on = it.sel.indexOf(k) > -1; return fbBox(o.ok === on, (o.ok ? (on ? 'Correct: ' : 'You missed this one: ') : (on ? 'Not correct: ' : 'Not an answer: ')) + esc(o.t), esc(o.why)); }).filter(function (h, k) { var o = it.opts[k]; return o.ok || it.sel.indexOf(k) > -1; }).join('');
+      check = it.sel.length === x.pick;
+    } else if (ty === 'dds') {
+      body = x.parts.map(function (p, i) {
+        var cls = it.done ? (it.sel[i] === p.ans ? ' class="ok"' : ' class="bad"') : '';
+        return '<div class="ddrow"><label for="dd' + i + '">' + esc(p.label) + '</label><select id="dd' + i + '"' + cls + (it.done ? ' disabled' : '') + '><option value="">Choose…</option>' + p.opts.map(function (o) { return '<option' + (it.sel[i] === o ? ' selected' : '') + '>' + esc(o) + '</option>'; }).join('') + '</select></div>';
+      }).join('');
+      if (it.done) fb = x.parts.map(function (p, i) { var ok = it.sel[i] === p.ans; return fbBox(ok, (ok ? 'Correct: ' : 'Not quite: ') + esc(p.label), (ok ? '' : 'The right answer is “' + esc(p.ans) + '.” ') + esc(p.why)); }).join('');
+      check = it.sel.every(function (v) { return v !== ''; });
+    } else if (ty === 'matrix') {
+      body = '<div class="tbl"><table class="mx"><thead><tr><th scope="col"><span class="vh">Condition</span></th>' + x.cols.map(function (c) { return '<th scope="col">' + esc(c) + '</th>'; }).join('') + '</tr></thead><tbody>' +
+        x.rows.map(function (r, i) { return '<tr><th scope="row">' + esc(r.label) + '</th>' + x.cols.map(function (c, k) { var cls = it.done && k === r.ans ? ' class="cellok"' : (it.done && it.sel[i] === k ? ' class="cellbad"' : ''); return '<td' + cls + '><input type="radio" name="mx' + i + '" value="' + k + '"' + (it.sel[i] === k ? ' checked' : '') + (it.done ? ' disabled' : '') + ' aria-label="' + esc(r.label + ': ' + c) + '"></td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></div>';
+      if (it.done) fb = x.rows.map(function (r, i) { var ok = it.sel[i] === r.ans; return fbBox(ok, (ok ? 'Correct: ' : 'Not quite: ') + esc(r.label), (ok ? '' : 'The right answer is “' + esc(x.cols[r.ans]) + '.” ') + esc(r.why)); }).join('');
+      check = it.sel.every(function (v) { return v >= 0; });
+    } else if (ty === 'ab') {
+      body = '<p class="qtext" style="font-size:19px">' + esc(x.a.q) + '</p>' + optList(it.oa, it.sa, it.done, 'a') + '<p class="qtext" style="font-size:19px">' + esc(x.b.q) + '</p>' + optList(it.ob, it.sb, it.done, 'b');
+      if (it.done) { var A = it.oa[it.sa], B = it.ob[it.sb]; fb = fbBox(A.ok, A.ok ? 'Part A correct!' : 'Part A: not quite. The answer is: ' + esc(x.a.c), esc(A.ok ? x.a.why : A.why + ' ' + x.a.why)) + fbBox(B.ok, B.ok ? 'Part B correct!' : 'Part B: not quite. The answer is: ' + esc(x.b.c), esc(B.ok ? x.b.why : B.why + ' ' + x.b.why)); }
+      check = it.sa >= 0 && it.sb >= 0;
+    } else if (ty === 'num') {
+      body = '<div class="ddrow"><label for="numin">Your answer</label><input id="numin" class="numin" type="text" inputmode="decimal" autocomplete="off" value="' + esc(it.val) + '"' + (it.done ? ' disabled' : '') + '><span>' + esc(x.unit) + '</span></div>';
+      if (it.done) fb = it.ok ? fbBox(true, 'Correct! ' + esc(x.c), esc(x.why)) : fbBox(false, 'Not quite. The answer is ' + esc(x.c) + '.', esc(x.why));
+      check = it.val.trim() !== '';
+    } else if (ty === 'write') {
+      body = '<textarea id="wr" rows="5" placeholder="Type your answer here…"' + (it.shown ? ' readonly' : '') + '>' + esc(it.val) + '</textarea>';
+      if (it.shown) fb = '<div class="fb right"><strong>Sample answer</strong>' + esc(x.sample) + '</div><div class="fb"><strong>Scoring</strong>' + esc(x.rubric) + '</div>' +
+        (it.done ? fbBox(it.ok, it.ok ? 'You marked your answer as complete.' : 'You marked this one to review.', '') : '<p class="note">Compare your answer with the sample. Be honest.</p><div class="grp actions" style="justify-content:flex-start"><button class="btn good" type="button" id="wr-ok">My answer had both pieces</button><button class="btn" type="button" id="wr-miss">I missed something</button></div>');
+    }
+    var actions = it.done ? '<div class="actions"><span></span><button class="btn primary" type="button" id="q-next">' + (Q.i + 1 === n ? 'See results' : 'Next question') + '</button></div>'
+      : ty === 'mc' ? '' : ty === 'write' ? (it.shown ? '' : '<div class="actions"><span></span><button class="btn primary" type="button" id="q-check">Show sample answer</button></div>')
+      : '<div class="actions"><span></span><button class="btn primary" type="button" id="q-check"' + (check ? '' : ' disabled') + '>Check my answer' + (ty === 'mc' || ty === 'num' ? '' : 's') + '</button></div>';
+    qv.innerHTML = quizTop() +
+      '<div class="meter"><div class="meter-top"><span>Question ' + (Q.i + 1) + ' of ' + n + '</span><span aria-live="polite">Score ' + Q.score + '</span></div><div class="track"><i class="got" style="width:' + (Q.i / n * 100) + '%"></i></div></div>' +
+      '<div class="qcard"><div class="cta" style="gap:6px"><span class="chip">TEKS ' + x.k + ' · ' + UNAME[x.u] + '</span>' + (TYPE_LABEL[ty] ? '<span class="chip">' + TYPE_LABEL[ty] + '</span>' : '') + '</div><p class="qtext">' + esc(x.q) + '</p>' +
+      (x.art ? '<div class="fig">' + FIG[x.art]() + '</div>' : '') + (x.table ? '<div class="dataset tbl">' + x.table + '</div>' : '') + body + fb + actions + '</div>';
+    bindQTop();
+    if (it.done) { $('q-next').addEventListener('click', function () { Q.i++; renderQuiz(); window.scrollTo(0, 0); }); return; }
+    var chk = $('q-check');
+    function setChk(v) { if (chk) chk.disabled = !v; }
+    if (ty === 'mc') qv.querySelectorAll('[data-k]').forEach(function (b) { b.addEventListener('click', function () { it.picked = +b.getAttribute('data-k'); finish(it, it.opts[it.picked].ok); }); });
+    if (ty === 'multi') {
+      qv.querySelectorAll('[data-k]').forEach(function (b) { b.addEventListener('click', function () { var k = +b.getAttribute('data-k'), at = it.sel.indexOf(k); if (at > -1) it.sel.splice(at, 1); else if (it.sel.length < x.pick) it.sel.push(k); renderQuiz(); }); });
+      chk.addEventListener('click', function () { finish(it, it.opts.every(function (o, k) { return o.ok === (it.sel.indexOf(k) > -1); })); });
+    }
+    if (ty === 'dds') {
+      x.parts.forEach(function (p, i) { $('dd' + i).addEventListener('change', function () { it.sel[i] = $('dd' + i).value; setChk(it.sel.every(function (v) { return v !== ''; })); }); });
+      chk.addEventListener('click', function () { finish(it, x.parts.every(function (p, i) { return it.sel[i] === p.ans; })); });
+    }
+    if (ty === 'matrix') {
+      qv.querySelectorAll('.mx input').forEach(function (r) { r.addEventListener('change', function () { it.sel[+r.name.slice(2)] = +r.value; setChk(it.sel.every(function (v) { return v >= 0; })); }); });
+      chk.addEventListener('click', function () { finish(it, x.rows.every(function (r, i) { return it.sel[i] === r.ans; })); });
+    }
+    if (ty === 'ab') {
+      qv.querySelectorAll('[data-a]').forEach(function (b) { b.addEventListener('click', function () { it.sa = +b.getAttribute('data-a'); renderQuiz(); }); });
+      qv.querySelectorAll('[data-b]').forEach(function (b) { b.addEventListener('click', function () { it.sb = +b.getAttribute('data-b'); renderQuiz(); }); });
+      chk.addEventListener('click', function () { finish(it, it.oa[it.sa].ok && it.ob[it.sb].ok); });
+    }
+    if (ty === 'num') {
+      var inp = $('numin');
+      inp.addEventListener('input', function () { it.val = inp.value; setChk(it.val.trim() !== ''); });
+      inp.addEventListener('keydown', function (e) { if (e.key === 'Enter' && it.val.trim() !== '') chk.click(); });
+      chk.addEventListener('click', function () { var v = parseFloat(it.val.replace(/,/g, '')); finish(it, isFinite(v) && Math.abs(v - x.ans) <= x.tol); });
+    }
+    if (ty === 'write') {
+      var ta = $('wr'); ta.addEventListener('input', function () { it.val = ta.value; });
+      if (chk) chk.addEventListener('click', function () { it.shown = true; renderQuiz(); });
+      if ($('wr-ok')) { $('wr-ok').addEventListener('click', function () { finish(it, true); }); $('wr-miss').addEventListener('click', function () { finish(it, false); }); }
+    }
+  }
+  function renderResults() {
+    var n = Q.list.length, m = Q.missed, ui = UNITS.map(function (u) { return u.id; }).indexOf(Q.unit), nextU = ui > -1 && ui < UNITS.length - 1 ? UNITS[ui + 1] : null;
+    var us = UNITS.filter(function (u) { return Q.byU[u.id]; }).map(function (u) { var s = Q.byU[u.id], p = Math.round(s.r / s.n * 100); return '<div><span>' + u.n + '</span><strong>' + s.r + ' / ' + s.n + ' (' + p + '%)</strong><div class="track"><i class="got" style="width:' + p + '%"></i></div></div>'; }).join('');
+    qv.innerHTML = quizTop() + '<div class="qcard"><p class="eyebrow">Quiz complete</p><p class="score">' + Q.score + ' of ' + n + '</p>' +
+      (us && Q.unit === 'all' ? '<h3 class="h3">Score by topic</h3><div class="unitscore">' + us + '</div><p class="note">Study the topic with the lowest score first.</p>' : '') +
+      (function () {
+        var ks = Object.keys(Q.byK).sort(function (a, b) { return Q.byK[a].r / Q.byK[a].n - Q.byK[b].r / Q.byK[b].n; });
+        var weak = ks.filter(function (k) { return Q.byK[k].r / Q.byK[k].n < 0.7; });
+        return '<h3 class="h3">' + (weak.length ? 'Areas to work on' : 'How you did on each TEKS') + '</h3>' +
+          (weak.length ? '<p>You scored below 70% on ' + (weak.length === 1 ? 'this TEKS' : 'these TEKS') + '. Review the notes, then practice ' + (weak.length === 1 ? 'it' : 'each one') + ' again.</p>' : '<p class="note">No TEKS below 70% on this quiz. Nice work!</p>') +
+          '<div class="pglist">' + ks.map(function (k) { return teksRow(k, Q.byK[k].r, Q.byK[k].n, ' on this quiz'); }).join('') + '</div><p class="note">See all your results in the <a href="#check">My progress</a> tab.</p>';
+      })() +
+      '<p>' + (m.length ? 'Read the explanations for what you missed, then retry just those questions.' : 'Perfect score. Take it again in a new order to lock it in.') + '</p>' +
+      (m.length ? '<ul class="review">' + m.map(function (x) { return '<li><p class="q">' + esc(x.q) + '</p><p class="a">Answer: ' + esc(x.c) + '</p><p class="w">' + esc(x.why) + ' (TEKS ' + x.k + ')</p></li>'; }).join('') + '</ul>' : '') +
+      '<div class="actions"><div class="grp">' + (m.length ? '<button class="btn primary" type="button" id="r-retry">Retry missed (' + m.length + ')</button>' : '') + '<button class="btn' + (m.length ? '' : ' primary') + '" type="button" id="r-all">Retake this quiz</button>' + (nextU ? '<button class="btn" type="button" id="r-next">Next topic: ' + nextU.n + '</button>' : '') + '</div></div></div>';
+    bindQTop(); bindPg(qv);
+    if (m.length) $('r-retry').addEventListener('click', function () { startQuiz(m); });
+    $('r-all').addEventListener('click', function () { startQuiz(quizPool()); });
+    if (nextU) $('r-next').addEventListener('click', function () { Q.unit = nextU.id; startQuiz(quizPool()); window.scrollTo(0, 0); });
+  }
+
+  /* ---------- tabs and routing ---------- */
+  var VIEWS = ['guide', 'cards', 'quiz', 'charts', 'check'];
+  function route() {
+    var v = location.hash.replace('#', ''); if (VIEWS.indexOf(v) < 0) v = 'guide';
+    VIEWS.forEach(function (n) { $('view-' + n).hidden = n !== v; $('tab-' + n).setAttribute('aria-current', n === v ? 'page' : 'false'); });
+    if (v === 'check') renderProgress();
+  }
+  VIEWS.forEach(function (n) { $('tab-' + n).addEventListener('click', function () { location.hash = n; window.scrollTo(0, 0); }); });
+  window.addEventListener('hashchange', route);
+  document.addEventListener('keydown', function (e) {
+    if (location.hash !== '#cards' || C.done) return;
+    var tag = (e.target && e.target.tagName) || ''; if (tag === 'SELECT' || tag === 'INPUT') return;
+    if (e.key === 'ArrowRight') go(1); else if (e.key === 'ArrowLeft') go(-1);
+  });
+  document.querySelectorAll('[data-hideans]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var box = $(b.getAttribute('data-hideans')), on = !box.classList.contains('hideans');
+      box.classList.toggle('hideans', on); box.querySelectorAll('.ans').forEach(function (a) { a.classList.remove('rev'); });
+      b.setAttribute('aria-pressed', String(on)); b.textContent = on ? 'Show all answers' : 'Practice mode: hide answers';
+    });
+  });
+  document.addEventListener('click', function (e) { var a = e.target.closest && e.target.closest('.hideans .ans'); if (a) a.classList.add('rev'); });
+  document.addEventListener('keydown', function (e) { if ((e.key === 'Enter' || e.key === ' ') && e.target.classList && e.target.classList.contains('ans') && e.target.closest('.hideans')) { e.preventDefault(); e.target.classList.add('rev'); } });
+
+  startDeck(cardPool(), true);
+  startQuiz(quizPool());
+  route();
+})();
+</script>
+</body></html>
